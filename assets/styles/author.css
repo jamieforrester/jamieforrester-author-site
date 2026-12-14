@@ -655,3 +655,12 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
   .book-landing .author-grid > img.portrait { order:-1; justify-self:center; width:min(200px,70%); }
 }
 
+/* Phones (homepage): show Anita's book larger and centred. The image has empty
+   transparent space on the right, so it is enlarged, shifted and clipped. */
+@media(max-width:600px) {
+  #anita .anita-author-grid > figure.anita-book-mockup { width:100%; max-width:340px; margin-top:6px; }
+  #anita .anita-book-mockup a { overflow:hidden; }
+  #anita .anita-book-mockup img { width:130%; max-width:none; margin-left:-11.9%; }
+  #anita .anita-book-mockup figcaption { margin-top:2px; }
+}
+

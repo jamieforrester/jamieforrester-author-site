@@ -623,3 +623,14 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
   .about-hero-grid > figure.about-portrait { order:-1; justify-self:center; width:min(200px,70%); }
 }
 
+/* Phones (Books page): show the AI book mock-up straight after its title. */
+@media(max-width:600px) {
+  #the-ai-did-what .catalogue-feature-grid { row-gap:0; }
+  #the-ai-did-what .catalogue-feature-grid > div { display:contents; }
+  #the-ai-did-what .catalogue-feature-grid > div > * { order:4; }
+  #the-ai-did-what .catalogue-feature-grid > div > .eyebrow { order:1; }
+  #the-ai-did-what .catalogue-feature-grid > div > .catalogue-feature-title { order:2; }
+  #the-ai-did-what .catalogue-feature-grid > figure { order:3; }
+  #the-ai-did-what .catalogue-feature-grid > figure { grid-row:auto; margin:4px 0 26px; }
+}
+

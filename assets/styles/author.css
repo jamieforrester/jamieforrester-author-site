@@ -609,3 +609,12 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
  .home-social-links a { transition:none; }
  .home-social-links a:hover { transform:none; }
 }
+
+/* Phones: portraits sit centred above each author's introduction. */
+@media(max-width:600px) {
+  #about .author-grid > .author-identity { order:-1; justify-self:center; width:min(200px,70%); }
+  .anita-author-grid { grid-template-areas:"portrait" "copy" "mockup"; }
+  #anita .author-grid > .author-identity { justify-self:center; width:min(200px,70%); }
+  .anita-author-grid > figure.anita-book-mockup { justify-self:center; width:min(315px,100%); }
+}
+

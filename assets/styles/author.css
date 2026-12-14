@@ -634,3 +634,13 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
   #the-ai-did-what .catalogue-feature-grid > figure { grid-row:auto; margin:4px 0 26px; }
 }
 
+/* Phones (homepage): show the book mock-up straight after the title. */
+@media(max-width:600px) {
+  .hero-grid { row-gap:0; }
+  .hero-grid > div { display:contents; }
+  .hero-grid > div > * { order:4; }
+  .hero-grid > div > .eyebrow { order:1; }
+  .hero-grid > div > h1 { order:2; }
+  .hero-grid > figure.hero-art { order:3; grid-row:auto; margin:4px 0 26px; }
+}
+

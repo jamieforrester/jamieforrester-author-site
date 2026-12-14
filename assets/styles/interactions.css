@@ -1,0 +1,122 @@
+/* Shared, low-amplitude hover behaviour, derived from the original practice
+   site's card lift, accent border and shadow. All interaction is CSS-only. */
+:root {
+  --motion-duration: 180ms;
+  --motion-easing: cubic-bezier(.2,.65,.35,1);
+  --motion-border: var(--site-ink, #232321);
+  --motion-shadow: 0 9px 23px rgba(0,0,0,.12), 0 2px 5px rgba(0,0,0,.05);
+  --motion-soft-shadow: 0 5px 16px rgba(0,0,0,.09);
+}
+
+/* Deliberately target actual card surfaces, not all arbitrary sections. */
+main :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,
+  .restricted-card,.book-card,.book-entry,.paper-card,.paper-pair-card,.trilogy-paper,
+  .paper-block,.foundation-block,.product-card,.dev-item,.process-card,.hw-card,
+  .fit-panel,.scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,
+  .snapshot-card,.behind-card,.trilogy-index-card,.loop-item,.map-item,.mmap-row,
+  .card,.card-full,.card-accent,.hero-strip,.scan-method-card) {
+  transition: transform var(--motion-duration) var(--motion-easing),
+    box-shadow var(--motion-duration) var(--motion-easing),
+    border-color var(--motion-duration) var(--motion-easing),
+    background-color var(--motion-duration) var(--motion-easing) !important;
+}
+:is(.button,.btn,.jf-contact-submit,.text-link,.main-nav a,.jf-primary a,.legacy-primary a,.nav-toggle) {
+  transition: transform var(--motion-duration) var(--motion-easing),
+    box-shadow var(--motion-duration) var(--motion-easing),
+    background-color var(--motion-duration) var(--motion-easing),
+    color var(--motion-duration) var(--motion-easing),
+    border-color var(--motion-duration) var(--motion-easing);
+}
+
+/* Focus has the same visual emphasis without moving the keyboard target. */
+main :is(.motion-card,.service-card,.proof-hub-card,.book-card,.book-entry,
+  .trilogy-paper,.paper-pair-card,.paper-block,.product-card,.foundation-block,
+  .scan-entry-card,.next-card,.hw-card):focus-within {
+  border-color: var(--motion-border) !important;
+  box-shadow: var(--motion-soft-shadow) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  /* Compact cards rise by a few pixels, just as in the original design.
+     Existing content, click targets, and semantic colour remain unchanged. */
+  main :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,
+    .restricted-card,.book-card,.paper-card,.paper-pair-card,.trilogy-paper,.paper-block,
+    .foundation-block,.product-card,.dev-item,.process-card,.hw-card,.fit-panel,
+    .scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,.snapshot-card,
+    .behind-card,.trilogy-index-card,.loop-item):hover {
+    transform: translateY(-3px) !important;
+    border-color: var(--motion-border) !important;
+    box-shadow: var(--motion-shadow) !important;
+  }
+  /* Large panels respond more gently to avoid shifting an entire section
+     while users read or interact with controls inside it. */
+  main :is(.card,.card-full,.card-accent,.hero-strip,.scan-method-card):hover {
+    border-color: var(--motion-border) !important;
+    box-shadow: var(--motion-soft-shadow) !important;
+    transform: none !important;
+  }
+  main :is(.map-item,.mmap-row):hover {
+    transform: translateX(3px);
+    border-color: var(--motion-border) !important;
+    box-shadow: var(--motion-soft-shadow) !important;
+  }
+
+  /* Editorial homepage entries are not boxed: the cover lifts gently. */
+  main .book-entry:hover {
+    border-color: var(--motion-border) !important;
+    transform: translateY(-2px);
+  }
+  main .book-entry img, main .hero-art .book-mockup {
+    transition: transform 220ms var(--motion-easing), box-shadow 220ms var(--motion-easing);
+  }
+  main .book-entry:hover img { transform: translateY(-2px); }
+  main .hero-art:hover .book-mockup { transform: translateY(-3px); box-shadow: var(--motion-shadow); }
+
+  :is(.button,.btn,.jf-contact-submit):not([disabled]):hover {
+    transform: translateY(-2px);
+    box-shadow: var(--motion-soft-shadow) !important;
+  }
+  :is(.button,.btn,.jf-contact-submit):not([disabled]):active {
+    transform: translateY(0);
+    box-shadow: none !important;
+  }
+}
+
+/* No synthetic hover movement on touch devices; honour reduced motion,
+   including legacy hover transforms that predate the light theme. */
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  main :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,
+    .restricted-card,.book-card,.book-entry,.paper-card,.paper-pair-card,.trilogy-paper,
+    .paper-block,.foundation-block,.product-card,.dev-item,.process-card,.hw-card,
+    .fit-panel,.scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,
+    .snapshot-card,.behind-card,.trilogy-index-card,.loop-item,.map-item,.mmap-row,
+    .card,.card-full,.card-accent,.hero-strip,.scan-method-card):hover,
+  :is(.button,.btn,.jf-contact-submit):hover { transform: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  main :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,
+    .restricted-card,.book-card,.book-entry,.paper-card,.paper-pair-card,.trilogy-paper,
+    .paper-block,.foundation-block,.product-card,.dev-item,.process-card,.hw-card,
+    .fit-panel,.scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,
+    .snapshot-card,.behind-card,.trilogy-index-card,.loop-item,.map-item,.mmap-row,
+    .card,.card-full,.card-accent,.hero-strip,.scan-method-card),
+  main .book-entry img, main .hero-art .book-mockup,
+  :is(.button,.btn,.jf-contact-submit,.text-link,.main-nav a,.jf-primary a,.legacy-primary a,.nav-toggle) {
+    transition: none !important;
+  }
+  main .book-entry:hover img, main .hero-art:hover .book-mockup,
+  main .mmap-row:hover .mmap-arrow, :is(.thumb,.extension-cover-img):hover {
+    transform: none !important;
+  }
+}
+
+/* Editorial homepage: subtle movement on the non-boxed author and work
+   sections, matching the rhythm of its book-cover and button interactions. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  main .author-grid .portrait, main .work-grid article, main .work-grid .text-link {
+    transition: transform 180ms var(--motion-easing), color 180ms var(--motion-easing);
+  }
+  main .author-grid .portrait:hover { transform: translateY(-3px); }
+  main .work-grid article:hover { transform: translateY(-2px); }
+  main .work-grid article:hover .text-link { color: var(--site-red, #a00404); transform: translateX(3px); }
+}

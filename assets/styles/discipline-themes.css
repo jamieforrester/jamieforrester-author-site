@@ -1,0 +1,116 @@
+/* Shared editorial palette for the Practice and Research overviews.
+   Retain their geometry, not a separate colour identity. */
+:root:is(.theme-practice,.theme-research) {
+  --discipline-rgb: var(--site-accent-rgb, 200,4,4);
+  --discipline-label: var(--site-red, #a00404);
+  --discipline-accent: var(--site-red, #a00404);
+  --discipline-deep: var(--site-red, #a00404);
+  --discipline-hover: var(--site-accent, #c80404);
+  --discipline-tint: var(--site-cream, #f6eee0);
+  --discipline-tint-strong: var(--site-cream, #f6eee0);
+  --discipline-border: var(--site-line, #d8d4ca);
+}
+:root:is(.theme-practice,.theme-research) {
+  --label-blue: var(--discipline-label);
+  --cta-blue: var(--discipline-accent);
+  --border: var(--discipline-border);
+  --border-soft: rgba(var(--discipline-rgb),.14);
+  --accent: var(--discipline-border);
+  --focus-ring: var(--discipline-accent);
+  --motion-border: var(--site-ink, #232321);
+  --motion-shadow: 0 9px 23px rgba(0,0,0,.12), 0 2px 5px rgba(0,0,0,.05);
+  --motion-soft-shadow: 0 5px 16px rgba(0,0,0,.09);
+  --focus-bg: var(--discipline-tint);
+  --shadow-hover: 0 0 0 1px rgba(0,0,0,.10), 0 8px 24px rgba(0,0,0,.09);
+}
+/* A nearly transparent tint over the cream paper, with a stronger outline
+   instead of solid colour blocks. Keep text dark and legible. */
+:is(.theme-practice,.theme-research) .hero-strip {
+  background:var(--site-cream, #f6eee0) !important;
+  border:2px solid rgba(var(--discipline-rgb),.64) !important;
+  border-top:4px solid var(--discipline-hover) !important;
+  color:var(--text-main);
+}
+:is(.theme-practice,.theme-research) .hero-strip:hover {
+  border-color:var(--discipline-hover) !important;
+}
+:is(.theme-practice,.theme-research) .hero-strip .hero-title {
+  color:var(--text-main) !important;
+}
+:is(.theme-practice,.theme-research) .hero-strip .hero-title span {
+  color:var(--discipline-accent) !important;
+}
+.theme-practice .hero-strip > div:last-child,
+.theme-research .research-glance {
+  background:rgba(var(--discipline-rgb),.045) !important;
+  border-left-color:rgba(var(--discipline-rgb),.22) !important;
+}
+.theme-research .research-glance-item {
+  background:rgba(var(--discipline-rgb),.025);
+  border-color:rgba(var(--discipline-rgb),.34);
+}
+.theme-research .research-glance-item strong { color:var(--discipline-accent); }
+.theme-practice .hero-strip img { border:4px solid var(--site-accent, #c80404) !important; }
+:is(.theme-practice,.theme-research) .btn-primary,
+:is(.theme-practice,.theme-research) .jf-contact-submit {
+  color:#fff !important;
+  background:var(--site-ink, #232321) !important;
+  border-color:var(--site-ink, #232321) !important;
+}
+:is(.theme-practice,.theme-research) .btn-primary:hover,
+:is(.theme-practice,.theme-research) .jf-contact-submit:hover {
+  color:#fff !important;
+  background:#494640 !important;
+  border-color:#494640 !important;
+}
+:is(.theme-practice,.theme-research) .btn-primary:focus-visible {
+  outline-color:var(--discipline-accent) !important;
+}
+:is(.theme-practice,.theme-research) .jf-contact-input:focus,
+:is(.theme-practice,.theme-research) .jf-contact-textarea:focus {
+  border-color:var(--discipline-accent) !important;
+  box-shadow:0 0 0 2px var(--discipline-accent) !important;
+}
+/* Status labels remain distinct through wording and weight. */
+.theme-research .status-dev {
+  color:var(--text-dim);
+  background:var(--panel-soft);
+  border-color:var(--border);
+}
+
+/* Keep the hero controls light and outlined, matching the airy treatment. */
+:is(.theme-practice,.theme-research) .hero-strip .btn-primary {
+  color:var(--discipline-accent) !important;
+  background:rgba(var(--discipline-rgb),.085) !important;
+  border:2px solid var(--discipline-hover) !important;
+}
+:is(.theme-practice,.theme-research) .hero-strip .btn-primary:hover {
+  background:rgba(var(--discipline-rgb),.16) !important;
+  color:var(--discipline-deep) !important;
+}
+:is(.theme-practice,.theme-research) .hero-strip .btn:not(.btn-primary) {
+  color:var(--text-main) !important;
+  background:transparent !important;
+  border-color:var(--discipline-border) !important;
+}
+:is(.theme-practice,.theme-research) .hero-strip .btn:not(.btn-primary):hover {
+  background:rgba(var(--discipline-rgb),.075) !important;
+  border-color:var(--discipline-hover) !important;
+  color:var(--discipline-accent) !important;
+}
+:is(.theme-practice,.theme-research) :is(.site-header,.author-compact-header) .main-nav {
+  --nav-focus:var(--discipline-accent);
+  --nav-hover:var(--discipline-tint);
+}
+:is(.theme-practice,.theme-research) .site-content .btn:not(.btn-primary):hover {
+  border-color:var(--discipline-hover);
+}
+.theme-practice .full-engagement {
+  --motion-border:var(--site-ink, #232321);
+  --motion-shadow:0 9px 23px rgba(0,0,0,.12);
+  --motion-soft-shadow:0 5px 16px rgba(0,0,0,.09);
+}
+.theme-practice .full-engagement .btn:hover {
+  border-color:#236c42 !important;
+  color:#236c42 !important;
+}

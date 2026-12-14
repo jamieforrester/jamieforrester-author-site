@@ -1,0 +1,170 @@
+/* Professional detail pages: one editorial system, aligned with the author
+   and overview pages. Content and functional controls remain independent. */
+.theme-editorial-detail {
+ --detail-space:clamp(48px,6vw,80px);
+ --detail-rail:clamp(24px,4.4vw,54px);
+ --detail-gap:clamp(20px,3vw,36px);
+ --detail-border:rgba(35,35,33,.18);
+}
+.theme-editorial-detail .site-content { padding-top:24px !important; }
+.theme-editorial-detail .site-content main { min-width:0; font-family:var(--site-sans); }
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero,.tools-overview-hero) {
+ background:var(--site-cream,#f6eee0) !important;
+ border:0 !important; border-radius:0 !important; box-shadow:none !important;
+ padding:var(--detail-rail) !important; margin:0 0 40px !important; overflow:visible;
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero) {
+ display:grid !important; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) !important;
+ align-items:center; gap:var(--detail-gap);
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero,.tools-overview-hero):hover {
+ transform:none !important; box-shadow:none !important;
+}
+.theme-editorial-detail .site-content :is(.hero-left,.hero-right,.method-hero-left,.method-hero-right,.scan-hero-left,.scan-hero-right) {
+ min-width:0; padding:0 !important; background:none !important; border:0 !important;
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero,.tools-overview-hero) .eyebrow {
+ font:600 12px/1.4 var(--site-sans) !important; letter-spacing:.12em;
+ color:var(--site-red); margin:0 0 20px !important;
+}
+.theme-editorial-detail .site-content :is(.hero-title,.method-hero-title,.scan-hero-title,.tools-overview-hero h1) {
+ font:700 clamp(2.15rem,4.1vw,3.85rem)/1.06 var(--site-sans) !important;
+ letter-spacing:-.055em !important; color:var(--site-ink) !important;
+ max-width:23ch; margin:0 0 24px !important; overflow-wrap:anywhere; text-wrap:balance;
+}
+.theme-editorial-detail .site-content :is(.hero-sub,.method-hero-sub,.scan-hero-sub,.tools-overview-hero p) {
+ font:400 16px/1.7 var(--site-sans) !important; color:var(--site-muted) !important;
+ max-width:63ch; margin:0 0 17px !important; letter-spacing:normal !important;
+}
+.theme-editorial-detail .site-content :is(.hero-actions,.method-hero-actions) {
+ display:flex; flex-wrap:wrap; gap:12px; margin-top:24px;
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero) .btn {
+ min-height:48px; padding:12px 18px !important; border-radius:3px !important;
+ font:600 14px/1.3 var(--site-sans) !important; letter-spacing:normal; text-transform:none;
+ white-space:normal;
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero) .btn-primary {
+ background:var(--site-accent) !important; border-color:var(--site-accent) !important; color:#fff !important;
+}
+.theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero) .btn-primary:hover {
+ background:var(--site-red) !important; border-color:var(--site-red) !important;
+}
+.theme-editorial-detail .site-content :is(h1,h2,h3,h4,h5) { color:var(--site-ink) !important; }
+.theme-editorial-detail .site-content .section-divider {
+ display:flex; justify-content:flex-start; align-items:center; gap:14px;
+ margin:var(--detail-space) 0 24px !important; padding:24px 0 0;
+ border-top:1px solid var(--site-line); scroll-margin-top:85px;
+}
+.theme-editorial-detail .site-content .section-divider::before {
+ content:""; display:block; background:var(--site-accent);
+ flex:0 0 8px; min-width:8px; width:8px; height:clamp(25px,3vw,35px); border-radius:0;
+}
+.theme-editorial-detail .site-content .section-divider::after { display:none; }
+.theme-editorial-detail .site-content .section-divider-label {
+ display:block; color:var(--site-ink) !important;
+ font:700 clamp(1.75rem,3.5vw,2.65rem)/1.13 var(--site-sans) !important;
+ letter-spacing:-.045em; text-transform:none; text-align:left; white-space:normal !important; margin:0;
+}
+.theme-editorial-detail .site-content .lead {
+ font:400 16px/1.75 var(--site-sans); max-width:76ch; margin-bottom:24px;
+}
+.theme-editorial-detail .site-content :is(.label,.label-note,.sc-index,.sc-type-pill,.price-label,.meta-chip,.method-step-num,.product-card-label,.scan-entry-eyebrow,.scan-entry-tag,.system-index,.system-type,.proof-hub-card__index,.proof-hub-card__class,.sc-cta-note) {
+ font-family:var(--site-sans) !important; font-size:12px !important; letter-spacing:.04em;
+ line-height:1.5; white-space:normal; text-transform:none;
+}
+.theme-editorial-detail .site-content :is(.label,.sc-index,.method-step-num,.proof-hub-card__index,.scan-entry-eyebrow) { color:var(--site-ink) !important; font-weight:600; }
+.theme-editorial-detail .site-content :is(.label-row,.card-head) {
+ border:0; padding:0; gap:10px 18px; flex-wrap:wrap;
+}
+.theme-editorial-detail .site-content .card-head-bar { background:var(--site-accent); }
+.theme-editorial-detail .site-content main > section.card {
+ background:transparent !important; border:0 !important; box-shadow:none !important;
+ border-radius:0 !important; padding:0 !important; margin-bottom:38px;
+}
+.theme-editorial-detail .site-content main > section.card:hover {
+ transform:none !important; box-shadow:none !important;
+}
+.theme-editorial-detail .site-content main > section.card > .card-body {
+ padding:0 !important;
+}
+.theme-editorial-detail .site-content :is(.sc-title,.proof-hub-card h3,.product-card h2,.method-step h3,.hw-card h3,.step h3,.dev-item h3) {
+ font:700 clamp(1.15rem,2vw,1.5rem)/1.25 var(--site-sans) !important;
+ letter-spacing:-.025em;
+}
+.theme-editorial-detail .site-content :is(.sc-lead,.sc-block p,.sc-block li,.sc-included li,.method-step p,.hw-card p,.hw-card li,.proof-hub-card p,.product-card-body p,.product-card-body li,.step-body p,.process-card p,.scan-method-item div span,.scan-method-note) {
+ font:400 15px/1.65 var(--site-sans) !important; color:var(--site-muted);
+}
+.theme-editorial-detail .site-content :is(p,li)[style*="font-size:13px"] { font-size:15px !important; line-height:1.65 !important; }
+.theme-editorial-detail .site-content :is(.sc-block h3,.sc-included h3,.process-card h3) {
+ font:700 16px/1.35 var(--site-sans) !important; color:var(--site-ink) !important;
+ letter-spacing:normal; text-transform:none;
+}
+.theme-editorial-detail .site-content :is(.sc-blocks,.services-grid,.method-steps-grid,.hw-grid,.proof-hub-grid,.dev-grid,.product-grid,.three-grid,.art-grid,.proof-grid,.process-strip,.comparison-cards-grid) { gap:20px !important; }
+.theme-editorial-detail .site-content :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,.restricted-card,.book-card,.paper-card,.paper-pair-card,.trilogy-paper,.paper-block,.foundation-block,.product-card,.dev-item,.process-card,.hw-card,.fit-panel,.scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,.snapshot-card,.behind-card,.trilogy-index-card,.loop-item,.map-item,.mmap-row,.scan-method-card,.method-step,.sc-block,.sc-included) {
+ border-color:var(--detail-border) !important;
+}
+.theme-editorial-detail .site-content :is(.motion-card,.proof-hub-card,.product-card,.dev-item,.process-card,.hw-card,.paper-card,.paper-pair-card,.scan-entry-card,.method-step,.sc-block,.sc-included,.fit-panel) {
+ background:var(--site-paper) !important; background-image:none !important; box-shadow:none;
+}
+.theme-editorial-detail .site-content :is(.service-card:not([aria-label="Full Redesign Artifact"]),.product-card,.proof-hub-card) {
+ background:var(--site-paper) !important; box-shadow:none;
+}
+.theme-editorial-detail .site-content :is(.sc-header,.product-card-head,.sc-cta,.scan-entry-badge) {
+ background:var(--site-cream) !important; border-color:var(--detail-border) !important;
+}
+.theme-editorial-detail .site-content .service-card[aria-label="Full Redesign Artifact"] :is(.sc-header,.sc-cta) {
+ background:transparent !important;
+}
+/* Smaller internal detail panes become a simple list of editorial sections. */
+.theme-editorial-detail .site-content :is(.sc-block,.sc-included) {
+ border:0 !important; border-top:1px solid var(--site-line) !important;
+ border-radius:0 !important; padding:16px 0 !important;
+}
+.theme-editorial-detail .site-content :is(.sc-body,.product-card-body) { padding:clamp(20px,3vw,30px); }
+.theme-editorial-detail .site-content .mmap-row {
+ background:transparent !important; border:0 !important; border-bottom:1px solid var(--site-line) !important;
+ border-radius:0 !important; padding:14px 0 !important; box-shadow:none !important;
+}
+.theme-editorial-detail .site-content .mmap-num,
+.theme-editorial-detail .site-content .scan-method-num {
+ background:var(--site-accent); color:#fff; display:inline-grid; place-items:center;
+ flex:0 0 34px; width:34px; height:32px; min-width:34px; border-radius:2px;
+ font:700 12px/1 var(--site-sans); letter-spacing:.02em;
+}
+.theme-editorial-detail .site-content .mmap-text { font:400 14px/1.5 var(--site-sans); }
+.theme-editorial-detail .site-content .mmap-text strong { font-size:16px; font-weight:600; color:var(--site-ink); }
+.theme-editorial-detail .site-content .signal-stat {
+ border:0 !important; border-top:1px solid var(--site-line) !important;
+ border-radius:0 !important; background:transparent !important; padding:14px 0 !important;
+}
+.theme-editorial-detail .site-content .signal-stat-num { color:var(--site-red); font-family:var(--site-sans); font-size:clamp(24px,3vw,36px); font-weight:700; }
+.theme-editorial-detail .site-content .signal-stat-label { font-family:var(--site-sans); font-size:13px; text-transform:none; letter-spacing:normal; }
+.theme-editorial-detail .site-content .hero-right a[style*="border:"] { border-color:var(--detail-border) !important; background:transparent !important; }
+.theme-editorial-detail .site-content .scan-method-card { background:var(--site-paper) !important; box-shadow:none !important; }
+.theme-editorial-detail .site-content .scan-method-card-head { background:var(--site-cream) !important; color:var(--site-ink); }
+@media(hover:hover) and (pointer:fine) {
+ .theme-editorial-detail .site-content :is(.motion-card,.offer-card,.service-card,.service-card-restricted,.proof-hub-card,.restricted-card,.book-card,.paper-card,.paper-pair-card,.trilogy-paper,.paper-block,.foundation-block,.product-card,.dev-item,.process-card,.hw-card,.fit-panel,.scan-entry-card,.next-card,.taxonomy-class,.quick-item,.bridge-panel,.snapshot-card,.behind-card,.trilogy-index-card,.loop-item,.map-item,.mmap-row,.scan-method-card,.method-step):hover,
+ .theme-editorial-detail .site-content .hero-right a[style*="border:"]:hover {
+  border-color:var(--site-ink) !important;
+  --motion-shadow:0 9px 23px rgba(0,0,0,.12),0 2px 5px rgba(0,0,0,.05);
+ }
+}
+@media(max-width:850px) {
+ .theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero) {
+  grid-template-columns:1fr !important; gap:30px;
+ }
+}
+@media(max-width:600px) {
+ .theme-editorial-detail .site-content { padding-top:12px !important; }
+ .theme-editorial-detail .site-content :is(.hero-strip,.method-hero,.scan-page-hero,.tools-overview-hero) {
+  padding:26px 22px !important; margin-bottom:32px !important;
+ }
+ .theme-editorial-detail .site-content :is(.hero-title,.method-hero-title,.scan-hero-title,.tools-overview-hero h1) {
+  font-size:clamp(2rem,8vw,2.65rem) !important;
+ }
+ .theme-editorial-detail .site-content .section-divider { margin-top:48px !important; padding-top:20px; gap:10px; }
+ .theme-editorial-detail .site-content :is(.services-grid,.method-steps-grid,.hw-grid,.proof-hub-grid,.dev-grid,.product-grid,.three-grid,.art-grid,.proof-grid,.process-strip,.comparison-cards-grid) {
+  grid-template-columns:1fr !important; gap:16px !important;
+ }
+}

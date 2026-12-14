@@ -181,8 +181,8 @@
 @media(max-width:850px) {
  :is(.theme-practice,.theme-research) .site-content .hero-strip { grid-template-columns:1fr !important; gap:32px; }
  :is(.theme-practice,.theme-research) .site-content .hero-strip .hero-title { max-width:22ch; }
- :is(.theme-practice,.theme-research) .site-content .hero-strip .overview-identity { align-items:flex-start !important; }
- :is(.theme-practice,.theme-research) .overview-identity p { text-align:left !important; }
+ :is(.theme-practice,.theme-research) .site-content .hero-strip .overview-identity { align-items:center !important; }
+ :is(.theme-practice,.theme-research) .overview-identity p { text-align:center !important; }
  .theme-research .research-glance-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 @media(max-width:600px) {

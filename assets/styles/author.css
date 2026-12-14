@@ -618,3 +618,8 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
   .anita-author-grid > figure.anita-book-mockup { justify-self:center; width:min(315px,100%); }
 }
 
+/* Phones: the About page portrait sits centred above the introduction. */
+@media(max-width:600px) {
+  .about-hero-grid > figure.about-portrait { order:-1; justify-self:center; width:min(200px,70%); }
+}
+

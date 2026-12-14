@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+
+<html lang="en-GB" class="theme-practice">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Professional Practice | Jamie Forrester</title>
+<meta content="Independent structural diagnosis for recurring organisational failure. Fixed-scope written engagements. Establish why previous fixes haven’t held before funding another." name="description"/><link href="https://www.jamieforrester.com/practice.html" rel="canonical"/>
+<link rel="icon" type="image/x-icon" href="./assets/images/branding/favicon.ico?v=jf-logo">
+<link rel="icon" type="image/png" sizes="128x128" href="./assets/images/branding/favicon.png?v=jf-logo">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --bg: #fcfbf8; --panel: #f5f1e9; --panel-soft: #f0ece4;
+  --text-main: #232321; --text-dim: #56514a; --text-faint: #635e55;
+  --border: #d8d4ca; --border-soft: rgba(62,52,43,0.060); --accent: #c2b9ab;
+  --label-blue: var(--discipline-label); --cta-blue: var(--discipline-accent);
+  --focus-ring: rgba(62,52,43,0.950); --focus-bg: rgba(62,52,43,0.080);
+  --radius-sm: 10px; --radius-md: 14px; --radius-lg: 18px; --radius-xl: 22px;
+  --shadow-soft: 0 10px 30px rgba(47,38,28,0.081);
+  --shadow-hover: 0 0 0 1px rgba(0,0,0,0.140), 0 18px 48px rgba(47,38,28,0.093);
+  --shadow-card: 0 2px 0 rgba(62,52,43,0.030) inset, 0 10px 30px rgba(47,38,28,0.081);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 60% 40% at 0% 0%, rgba(var(--discipline-rgb),0.045) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 100% 80%, rgba(var(--discipline-rgb),0.022) 0%, transparent 50%);
+  color: var(--text-main);
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6; font-size: 16px; -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility; font-feature-settings: "ss01" 1, "cv05" 1;
+}
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px 56px; }
+.skip-link { position: absolute; left: 12px; top: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--accent); background: var(--panel); color: #232321; transform: translateY(-200%); transition: transform 120ms ease; z-index: 9999; text-decoration: none; font-size: 12px; font-family: "IBM Plex Mono", monospace; }
+.skip-link:focus-visible { transform: translateY(0); outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+a { color: #232321; text-decoration: none; border-bottom: 1px solid rgba(62,52,43,0.180); padding-bottom: 1px; font-size: 14px; transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease; }
+a:hover { border-bottom-color: #232321; background: rgba(62,52,43,0.050); }
+a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; border-bottom-color: transparent; background: var(--focus-bg); border-radius: 6px; }
+.muted-link { color: var(--text-dim); border-bottom-color: transparent; }
+.muted-link:hover { border-bottom-color: rgba(62,52,43,0.450); }
+.link-blue { color: var(--cta-blue); border-bottom-color: transparent; }
+.link-blue:hover { border-bottom-color: rgba(var(--discipline-rgb),0.850); background: rgba(var(--discipline-rgb),0.080); }
+
+.site-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; background: rgba(252,251,248,0.940); backdrop-filter: blur(18px) saturate(180%); -webkit-backdrop-filter: blur(18px) saturate(180%); border-bottom: 1px solid var(--border-soft); padding: 0 24px; transform: translateY(-100%); transition: transform 280ms cubic-bezier(0.4,0,0.2,1), opacity 280ms ease; opacity: 0; }
+.site-nav.nav-visible { transform: translateY(0); opacity: 1; }
+.site-nav-inner { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 56px; }
+.site-nav-brand { display: flex; align-items: center; gap: 12px; min-width: 0; border-bottom: none; padding-bottom: 0; }
+.site-nav-brand:hover { background: transparent; }
+.nav-avatar { width: 38px; height: 38px; border-radius: 0 !important; object-fit: contain; object-position: center; flex: 0 0 auto; border: none !important; background: transparent; }
+.site-nav-name { font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #232321; white-space: nowrap; }
+.site-nav-links { display: flex; align-items: center; gap: 14px; }
+.site-nav-links a { font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); border-bottom: none; padding: 6px 4px; transition: color 160ms ease; }
+.site-nav-links a:hover { color: #232321; }
+.nav-short { display: none; }
+    .nav-full { display: inline; }
+    /* nav-cta removed */
+.nav-how-short { display: none; }
+    
+
+header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-4,20px); padding: 40px 0 var(--space-5,24px); border-bottom: 1px solid var(--border-soft); margin-bottom: var(--space-6,32px); }
+.h-left { display: flex; align-items: flex-start; gap: 20px; min-width: 0; }
+.avatar { width: 80px; height: 80px; border-radius: 0 !important; object-fit: contain; object-position: center; flex: 0 0 auto; border: none !important; background: transparent; }
+.avatar:hover { border-color: rgba(var(--discipline-rgb),0.350); }
+h1 { margin: 0; font-size: clamp(1.1rem, 1rem + 0.5vw, 1.35rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.h-sub { margin-top: 5px; font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.16em; }
+.h-pill { margin-top: 10px; display: inline-flex; align-items: center; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: rgba(62,52,43,0.015); font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--text-dim); line-height: 1.4; }
+.top-cta { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; padding-top: 40px; row-gap: 6px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 14px; border-radius: 10px; border: 1px solid var(--accent); background: rgba(62,52,43,0.018); color: #232321; font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 500; text-decoration: none; line-height: 1; text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap; border-bottom: none; padding-bottom: 9px; transition: transform 140ms ease, background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease; }
+.btn:hover { background: rgba(62,52,43,0.050); border-bottom: none; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(47,38,28,0.058); }
+.btn:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; background: var(--focus-bg); }
+.btn-primary { color: var(--cta-blue); border-color: rgba(var(--discipline-rgb),0.320); background: rgba(var(--discipline-rgb),0.080); box-shadow: inset 0 1px 0 rgba(62,52,43,0.040); }
+.btn-primary:hover { background: rgba(var(--discipline-rgb),0.140); border-color: rgba(var(--discipline-rgb),0.500); box-shadow: 0 0 0 1px rgba(0,0,0,0.120), 0 8px 24px rgba(47,38,28,0.064); }
+.btn-full { width: 100%; justify-content: center; }
+.btn-large { padding: 12px 20px; font-size: 12px; border-radius: 12px; letter-spacing: 0.1em; padding-bottom: 12px; }
+.ico { display: inline-flex; align-items: center; justify-content: center; }
+.ico svg { display: block; }
+
+.eyebrow { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--label-blue); margin: 0 0 10px; }
+.mini-kicker { display: block; font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--label-blue); margin: 0 0 10px; }
+.label { font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; color: var(--label-blue); }
+.label-note { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.08em; white-space: nowrap; text-transform: lowercase; color: var(--label-blue); }
+
+
+
+.hero-strip { display: block; border: 1px solid rgba(var(--discipline-rgb),0.280); border-top: 3px solid rgba(var(--discipline-rgb),0.750); border-radius: var(--radius-xl); background: linear-gradient(135deg, rgba(var(--discipline-rgb),0.070) 0%, rgba(var(--discipline-rgb),0.020) 45%, rgba(62,52,43,0.006) 100%); margin-bottom: var(--space-6,32px); overflow: hidden; box-shadow: 0 0 0 1px rgba(0,0,0,0.060), 0 24px 64px rgba(47,38,28,0.130), inset 0 1px 0 rgba(62,52,43,0.060); transition: border-color 200ms ease, box-shadow 200ms ease; }
+.hero-strip:hover { border-color: rgba(var(--discipline-rgb),0.200); box-shadow: var(--shadow-hover); }
+.hero-left { padding: 36px 32px 36px 36px; border-right: 1px solid var(--border-soft); }
+.hero-right { padding: 28px 24px; background: rgba(47,38,28,0.072); display: flex; flex-direction: column; justify-content: center; }
+.hero-title { margin: 0 0 16px; font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.7rem); line-height: 1.08; letter-spacing: -0.04em; font-weight: 700; color: #232321; max-width: 18ch; }
+.hero-sub { margin: 0 0 14px; color: #494640; font-size: clamp(0.95rem, 0.9rem + 0.15vw, 1.03rem); line-height: 1.72; max-width: 60ch; }
+.hero-sub strong { color: #232321; font-weight: 600; }
+.hero-rule { margin: 20px 0; border: none; border-top: 1px solid var(--border-soft); }
+.hero-statement { margin: 0; font-size: clamp(0.92rem, 0.88rem + 0.12vw, 0.98rem); color: var(--text-dim); line-height: 1.6; font-style: italic; }
+.hero-statement strong { color: #292724; font-style: normal; font-weight: 600; }
+.hero-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 22px; }
+
+.quick { border-left: 2px solid rgba(var(--discipline-rgb),0.280); padding-left: 18px; }
+.quick dl { margin: 0; display: grid; gap: 10px; }
+.quick-item { display: grid; gap: 4px; padding: 10px 12px; border: 1px solid rgba(62,52,43,0.055); border-radius: 10px; background: rgba(62,52,43,0.014); transition: border-color 160ms ease, background 160ms ease; }
+.quick-item:hover { border-color: rgba(var(--discipline-rgb),0.180); background: rgba(var(--discipline-rgb),0.030); }
+.qk { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--label-blue); line-height: 1.3; margin: 0; }
+.qv { margin: 0; font-size: 13px; color: #56514a; line-height: 1.58; }
+.qv strong { color: #292724; font-weight: 600; }
+
+.section-divider { margin: 72px 0 48px; display: flex; align-items: center; gap: 16px; justify-content: center; }
+.section-divider::before, .section-divider::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(var(--discipline-rgb),0.250), transparent); min-width: 40px; }
+.section-divider-label { font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--label-blue); white-space: nowrap; }
+
+    /* Arrow chain */
+    .arrow-chain { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; text-align: right; border: 1px solid rgba(62,52,43,0.080); border-radius: 12px; padding: 12px 16px; background: rgba(62,52,43,0.014); align-self: flex-start; }
+    .arrow-chain span { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.1em; color: var(--text-faint); white-space: nowrap; }
+    
+
+.offer-hero { border-color: rgba(var(--discipline-rgb),0.200); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.060) 0%, rgba(62,52,43,0.012) 50%), linear-gradient(180deg, rgba(62,52,43,0.018) 0%, rgba(62,52,43,0.008) 100%); }
+    .card { background: linear-gradient(160deg, rgba(62,52,43,0.022) 0%, rgba(62,52,43,0.008) 100%); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px; min-width: 0; box-shadow: var(--shadow-card); margin-bottom: var(--space-5,24px); transition: border-color 180ms ease, box-shadow 180ms ease; }
+    .card:hover { border-color: rgba(62,52,43,0.120); box-shadow: 0 0 0 1px rgba(62,52,43,0.040), 0 14px 38px rgba(47,38,28,0.081); }
+    .offer-hero.card { border-color: rgba(var(--discipline-rgb),0.200); }
+
+    /* What changes */
+    .what-changes { margin-bottom: 24px; }
+    .what-changes-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 28px; flex-wrap: wrap; }
+    .what-changes-title { margin: 0 0 10px; font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1.1; color: #232321; }
+    .what-changes-sub { margin: 0; font-size: 14px; color: var(--text-dim); line-height: 1.7; max-width: 60ch; }
+    .what-changes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .what-changes-item { padding: 22px 24px; border: 1px solid rgba(var(--discipline-rgb),0.120); border-left-width: 2px; border-radius: var(--radius-xl); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.030) 0%, rgba(62,52,43,0.008) 100%); display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
+    .what-changes-item:nth-child(1) { border-left-color: rgba(var(--discipline-rgb),0.250); }
+    .what-changes-item:nth-child(2) { border-left-color: rgba(var(--discipline-rgb),0.550); }
+    .what-changes-item:nth-child(3) { border-left-color: rgba(var(--discipline-rgb),0.900); }
+    .what-changes-num { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.14em; color: var(--label-blue); }
+    .what-changes-label { margin: 0; font-size: 14px; font-weight: 700; color: #232321; letter-spacing: -0.02em; line-height: 1.25; }
+    .what-changes-desc { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.68; }
+    .what-changes.card { margin-bottom: 24px; }
+
+    @keyframes fadeSlideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bridge-panel { padding: 18px; border: 1px solid rgba(62,52,43,0.060); border-radius: 14px; background: rgba(62,52,43,0.014); min-width: 0; transition: border-color 160ms ease, background 160ms ease, transform 160ms ease; }
+.bridge-panel:hover { border-color: rgba(var(--discipline-rgb),0.180); background: rgba(var(--discipline-rgb),0.020); transform: translateY(-1px); }
+.bridge-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.bridge-list li { padding-left: 16px; position: relative; color: #56514a; font-size: 13px; line-height: 1.6; }
+.bridge-list li::before { content: "→"; position: absolute; left: 0; color: var(--text-faint); }
+
+.offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+.offer-card { display: flex; flex-direction: column; border-radius: 18px; overflow: hidden; border: 1px solid rgba(var(--discipline-rgb),0.200); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.055) 0%, rgba(var(--discipline-rgb),0.015) 40%, rgba(62,52,43,0.008) 100%); box-shadow: inset 0 1px 0 rgba(62,52,43,0.040), 0 8px 24px rgba(47,38,28,0.058); transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease; }
+.offer-card:hover { border-color: rgba(var(--discipline-rgb),0.300); box-shadow: inset 0 1px 0 rgba(62,52,43,0.050), 0 0 0 1px rgba(0,0,0,0.080), 0 14px 36px rgba(47,38,28,0.075); transform: translateY(-2px); }
+.offer-card-header { padding: 18px 20px 16px; border-bottom: 1px solid rgba(var(--discipline-rgb),0.100); background: rgba(var(--discipline-rgb),0.030); display: flex; flex-direction: column; gap: 10px; }
+.offer-card-header-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.offer-card-index { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--label-blue); }
+.offer-card-type { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(62,52,43,0.070); background: rgba(62,52,43,0.016); font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--text-faint); line-height: 1; }
+.offer-card-price { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.offer-card-price-amount { font-family: "IBM Plex Mono", monospace; font-size: 18px; font-weight: 700; color: #232321; letter-spacing: -0.04em; line-height: 1; }
+.offer-card-price-label { font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
+.offer-card-title { margin: 0; font-size: 15px; font-weight: 700; color: #232321; letter-spacing: -0.02em; line-height: 1.25; }
+.offer-card-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.offer-use { margin: 0; color: var(--text-dim); font-size: 13px; line-height: 1.62; }
+.offer-insight { display: flex; gap: 10px; padding: 11px 13px; border: 1px solid rgba(var(--discipline-rgb),0.120); border-radius: 11px; background: rgba(var(--discipline-rgb),0.035); }
+.offer-insight-bar { width: 2px; border-radius: 2px; background: linear-gradient(180deg, rgba(var(--discipline-rgb),0.700) 0%, rgba(var(--discipline-rgb),0.200) 100%); flex: 0 0 auto; align-self: stretch; }
+.offer-insight-text { font-size: 13px; color: #56514a; line-height: 1.65; margin: 0; }
+.offer-insight-text strong { color: #292724; font-weight: 600; }
+.offer-section { padding-top: 14px; border-top: 1px solid rgba(62,52,43,0.060); }
+.offer-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.offer-list li { padding-left: 16px; position: relative; color: #56514a; font-size: 13px; line-height: 1.6; }
+.offer-list li::before { content: "→"; position: absolute; left: 0; color: var(--text-faint); }
+.offer-card-cta { padding: 16px 20px 18px; border-top: 1px solid rgba(var(--discipline-rgb),0.100); background: rgba(var(--discipline-rgb),0.025); display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.offer-card-cta-note { font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); text-align: center; }
+.offer-footer { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; padding-top: 18px; border-top: 1px solid rgba(62,52,43,0.060); }
+@media (max-width: 600px) {
+      .site-nav-links a { padding: 5px 6px; font-size: 9px; letter-spacing: 0.06em; }
+      .site-nav-name { display: none; } .offer-footer { grid-template-columns: 1fr; } }
+.offer-footer-block { padding: 12px 14px; border: 1px solid rgba(62,52,43,0.060); border-radius: 12px; background: rgba(62,52,43,0.012); }
+.offer-footer-block p { margin: 0; color: var(--text-dim); font-size: 13px; line-height: 1.62; }
+.offer-chip { display: inline-flex; align-items: center; justify-content: center; padding: 5px 9px; border-radius: 999px; border: 1px solid rgba(var(--discipline-rgb),0.500); background: rgba(var(--discipline-rgb),0.180); font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.10em; color: var(--discipline-label); text-transform: uppercase; white-space: nowrap; }
+.offer-chip-blue { background: rgba(var(--discipline-rgb),0.180); border-color: rgba(var(--discipline-rgb),0.450); color: var(--discipline-label); font-weight: 600; letter-spacing: 0.05em; }
+
+.artifact-preview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.trilogy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 720px) { .trilogy-grid { grid-template-columns: 1fr; } }
+.index-proof-card { display: flex; flex-direction: column; }
+    .label-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border-soft); padding-bottom: 14px; margin-bottom: 18px; }
+.selected-research-intro { margin: 0 0 20px; font-size: 14px; line-height: 1.7; color: var(--text-dim); }
+.selected-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 14px; align-items: stretch; }
+.paper-stack { display: grid; gap: 14px; }
+.paper-card, .snapshot-card, .behind-card { padding: 18px; border: 1px solid rgba(62,52,43,0.060); border-radius: 14px; background: rgba(62,52,43,0.014); transition: border-color 160ms ease, background 160ms ease, transform 160ms ease; }
+.paper-card:hover, .snapshot-card:hover, .behind-card:hover { border-color: rgba(var(--discipline-rgb),0.180); background: rgba(var(--discipline-rgb),0.020); transform: translateY(-1px); }
+.paper-card-accent { background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.050) 0%, rgba(var(--discipline-rgb),0.018) 100%); border-color: rgba(var(--discipline-rgb),0.180); }
+.paper-card-head, .snapshot-head, .behind-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.paper-row { display: grid; grid-template-columns: 68px 1fr; gap: 14px; align-items: start; min-width: 0; }
+.thumb { width: 68px; height: 92px; border-radius: 10px; border: 1px solid rgba(62,52,43,0.100); background: rgba(62,52,43,0.030); object-fit: cover; display: block; }
+.paper-cover-plain { filter: none; border-color: rgba(62,52,43,0.160); box-shadow: 0 8px 20px rgba(47,38,28,0.058); }
+.paper-title { margin: 0 0 8px; font-size: 15px; font-weight: 600; color: #232321; line-height: 1.28; letter-spacing: -0.02em; }
+.small { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.65; }
+.actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.side-stack { display: grid; gap: 14px; }
+.snapshot-box { display: grid; gap: 0; padding: 4px 14px; border: 1px solid rgba(var(--discipline-rgb),0.140); border-radius: 12px; background: rgba(var(--discipline-rgb),0.025); }
+.snapshot-line { margin: 0; display: grid; grid-template-columns: 140px 1fr; gap: 12px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid rgba(62,52,43,0.050); font-size: 13px; line-height: 1.6; color: #56514a; }
+.snapshot-line:last-child { border-bottom: none; }
+.snapshot-k { color: var(--text-faint); font-family: "IBM Plex Mono", monospace; font-size: 11px; white-space: nowrap; }
+
+    .research-strip-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .research-strip-left { flex: 1; min-width: 0; }
+    .research-strip-desc { margin: 0 0 20px; font-size: 14px; color: var(--text-dim); line-height: 1.68; max-width: 60ch; }
+    .research-strip-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .research-strip-stats { display: flex; gap: 10px; flex-shrink: 0; flex-wrap: wrap; }
+    /* Trilogy index cards */
+    .trilogy-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 16px; }
+    .trilogy-index-card { display: flex; flex-direction: column; border: 1px solid rgba(62,52,43,0.080); border-radius: 16px; overflow: hidden; background: rgba(62,52,43,0.014); transition: border-color 160ms ease, transform 160ms ease; box-shadow: 0 2px 12px rgba(47,38,28,0.058); }
+    .trilogy-index-card:hover { border-color: rgba(var(--discipline-rgb),0.220); transform: translateY(-1px); }
+    .trilogy-index-card-1 { }
+    .trilogy-index-card-2 { }
+    .trilogy-index-card-3 { }
+    .trilogy-index-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px; border-bottom: 1px solid rgba(62,52,43,0.060); background: rgba(62,52,43,0.020); }
+    .trilogy-index-num { font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--label-blue); }
+    .trilogy-index-cover { display: block; width: 100%; height: 160px; object-fit: cover; object-position: top; }
+    .trilogy-index-title { margin: 0; font-size: 13px; font-weight: 700; color: #232321; letter-spacing: -0.01em; line-height: 1.3; }
+    .trilogy-index-desc { margin: 0; font-size: 12px; color: var(--text-dim); line-height: 1.65; flex: 1; }
+    .trilogy-index-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .trilogy-index-links { display: flex; gap: 12px; padding-top: 8px; border-top: 1px solid rgba(62,52,43,0.050); margin-top: auto; }
+    .trilogy-index-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 4px; }
+    .trilogy-index-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+    .trilogy-index-ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Fit panels */
+    .fit-services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+    .fit-panel { border-radius: 16px; overflow: hidden; border: 1px solid rgba(62,52,43,0.070); }
+    .fit-panel-good { border-color: rgba(var(--discipline-rgb),0.200); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.040) 0%, rgba(var(--discipline-rgb),0.010) 100%); }
+    .fit-panel-bad { border-color: rgba(62,52,43,0.070); background: rgba(62,52,43,0.012); }
+    .fit-panel-head { padding: 16px 18px 14px; border-bottom: 1px solid rgba(62,52,43,0.060); }
+    .fit-panel-good .fit-panel-head { border-bottom-color: rgba(var(--discipline-rgb),0.120); }
+    .fit-panel-badge { display: inline-flex; align-items: center; margin-bottom: 10px; font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; border-radius: 6px; padding: 3px 8px; line-height: 1; }
+    .fit-panel-badge-good { color: var(--cta-blue); background: rgba(var(--discipline-rgb),0.120); border: 1px solid rgba(var(--discipline-rgb),0.250); }
+    .fit-panel-badge-bad { color: var(--text-faint); background: rgba(62,52,43,0.040); border: 1px solid rgba(62,52,43,0.080); }
+    .fit-panel-lead { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+    .fit-panel-bad .fit-panel-lead { color: var(--text-faint); }
+    .fit-check-list { margin: 0; padding: 12px 18px; list-style: none; display: grid; gap: 0; }
+    .fit-check-list li { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; border-bottom: 1px solid rgba(62,52,43,0.040); font-size: 13px; color: var(--text-dim); line-height: 1.5; }
+    .fit-check-list li:last-child { border-bottom: none; }
+    .fit-check-list-bad li { color: var(--text-faint); }
+    .fit-check { font-family: "IBM Plex Mono", monospace; font-size: 11px; flex-shrink: 0; color: var(--cta-blue); }
+    .fit-check-bad { color: #635e55; }
+.body-of-work { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 14px; }
+.body-stat { padding: 12px; border: 1px solid rgba(62,52,43,0.060); border-radius: 12px; background: rgba(62,52,43,0.014); }
+.body-stat-num { display: block; font-family: "IBM Plex Mono", monospace; font-size: 24px; font-weight: 700; line-height: 1; color: var(--cta-blue); margin-bottom: 6px; }
+.body-stat-label { display: block; font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); line-height: 1.4; }
+
+.lead { margin: 0 0 16px; color: #56514a; font-size: 15px; line-height: 1.72; max-width: 76ch; }
+.lead strong { color: #232321; }
+
+/* Scan entry card */
+.scan-entry-card { margin-bottom: 32px; border: 1px solid rgba(var(--discipline-rgb),0.280); border-radius: 18px; overflow: hidden; background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.070) 0%, rgba(var(--discipline-rgb),0.020) 50%, rgba(62,52,43,0.008) 100%); box-shadow: 0 0 0 1px rgba(0,0,0,0.060), 0 12px 32px rgba(47,38,28,0.070); }
+.scan-entry-badge { display: flex; align-items: center; justify-content: space-between; padding: 10px 22px; border-bottom: 1px solid rgba(var(--discipline-rgb),0.140); background: rgba(var(--discipline-rgb),0.040); }
+.scan-entry-eyebrow { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--label-blue); }
+.scan-entry-tag { font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); background: rgba(62,52,43,0.040); border: 1px solid rgba(62,52,43,0.080); border-radius: 6px; padding: 3px 8px; }
+.scan-entry-main { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 22px; flex-wrap: wrap; }
+.scan-entry-left { flex: 1; min-width: 0; }
+.scan-entry-title { margin: 0 0 6px; font-size: 15px; font-weight: 700; color: #232321; letter-spacing: -0.02em; line-height: 1.3; }
+.scan-entry-body { margin: 0; font-size: 13px; color: var(--text-dim); line-height: 1.65; max-width: 64ch; }
+
+/* Fit block */
+.fit-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 32px; }
+.fit-card-good { border-color: rgba(var(--discipline-rgb),0.180); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.040) 0%, rgba(62,52,43,0.010) 100%); margin-bottom: 0; padding: 20px; }
+.fit-card-bad { margin-bottom: 0; padding: 20px; }
+.fit-lead { margin: 0 0 14px; font-size: 13px; color: var(--text-dim); line-height: 1.65; }
+.fit-list { margin: 0 0 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+.fit-list li { padding-left: 18px; position: relative; font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+.fit-list li::before { content: "→"; position: absolute; left: 0; color: var(--label-blue); }
+.fit-list-muted li::before { color: var(--text-faint); }
+.fit-list-muted li { color: var(--text-faint); }
+.fit-boundary { margin: 14px 0 0; font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--text-faint); line-height: 1.6; padding-top: 14px; border-top: 1px solid rgba(62,52,43,0.060); font-style: italic; }
+@media (max-width: 720px) { .fit-two-col { grid-template-columns: 1fr; } }
+
+/* Process strip */
+.process-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: stretch; }
+.process-card { padding: 22px 20px 22px; border: 1px solid rgba(var(--discipline-rgb),0.120); border-radius: 14px; background: rgba(var(--discipline-rgb),0.025); min-width: 0; position: relative; overflow: hidden; transition: border-color 160ms ease, background 160ms ease; }
+.process-card:hover { border-color: rgba(var(--discipline-rgb),0.240); background: rgba(var(--discipline-rgb),0.045); }
+.process-card:nth-child(1) { border-left: 2px solid rgba(var(--discipline-rgb),0.200); }
+.process-card:nth-child(2) { border-left: 2px solid rgba(var(--discipline-rgb),0.450); }
+.process-card:nth-child(3) { border-left: 2px solid rgba(var(--discipline-rgb),0.850); }
+.process-card-num { position: absolute; top: -4px; right: 10px; font-family: "IBM Plex Mono", monospace; font-size: 42px; font-weight: 700; color: rgba(var(--discipline-rgb),0.045); line-height: 1; letter-spacing: -0.04em; user-select: none; pointer-events: none; }
+.process-step { display: inline-flex; align-items: center; margin-bottom: 12px; font-family: "IBM Plex Mono", monospace; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--label-blue); background: rgba(var(--discipline-rgb),0.100); border: 1px solid rgba(var(--discipline-rgb),0.200); border-radius: 6px; padding: 3px 7px; line-height: 1; }
+.process-card p { margin: 0; color: var(--text-dim); font-size: 13px; line-height: 1.65; }
+.process-card strong { color: #232321; font-size: 14px; font-weight: 700; display: block; margin-bottom: 5px; }
+
+/* Signal box */
+.signal-box { padding: 20px 22px; border: 1px solid rgba(var(--discipline-rgb),0.150); border-radius: 14px; background: rgba(var(--discipline-rgb),0.025); margin-top: 16px; }
+.signal-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; }
+.signal-item { display: grid; grid-template-columns: 28px 1fr; gap: 0 12px; padding: 11px 0; border-bottom: 1px solid rgba(62,52,43,0.050); align-items: baseline; }
+.signal-item:last-child { border-bottom: none; padding-bottom: 0; }
+.signal-item:first-child { padding-top: 0; }
+.signal-num { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--discipline-label); letter-spacing: 0.08em; line-height: 1.8; }
+.signal-item strong { color: #292724; font-weight: 600; font-size: 13px; }
+.signal-item span { color: var(--text-faint); font-size: 13px; }
+
+/* Callout */
+.callout { margin-top: 24px; padding: 0 0 0 16px; border-left: 2px solid rgba(var(--discipline-rgb),0.400); }
+.callout p { margin: 0; color: var(--text-dim); font-size: 14px; line-height: 1.65; }
+.callout p strong { color: #292724; font-weight: 600; }
+
+/* Fork block */
+.fork-block { margin: 28px 0 8px; padding: 8px 0 48px; text-align: center; }
+.fork-label { margin: 0 0 14px; font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--text-faint); }
+.fork-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.fork-actions .btn { min-width: 220px; justify-content: center; }
+
+/* ── 60-Second Scan ── */
+.scan-section { border-color: rgba(var(--discipline-rgb),0.160); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.040) 0%, rgba(62,52,43,0.010) 60%), linear-gradient(180deg, rgba(62,52,43,0.018) 0%, rgba(62,52,43,0.006) 100%); }
+.scan-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.scan-q { margin-bottom: 16px; }
+.scan-q-label { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.scan-num { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.14em; color: var(--label-blue); background: rgba(var(--discipline-rgb),0.100); border: 1px solid rgba(var(--discipline-rgb),0.200); border-radius: 6px; padding: 3px 7px; line-height: 1; text-transform: uppercase; flex: 0 0 auto; }
+.scan-q-title { font-size: 13px; font-weight: 600; color: #292724; letter-spacing: -0.01em; }
+.scan-hint { margin: 0 0 8px; font-size: 12px; color: var(--text-faint); line-height: 1.55; }
+.scan-input { width: 100%; font-family: "IBM Plex Sans", sans-serif; font-size: 13px; color: var(--text-main); background: rgba(62,52,43,0.040); border: 1px solid rgba(62,52,43,0.080); border-radius: 10px; padding: 10px 12px; resize: vertical; min-height: 68px; line-height: 1.6; box-sizing: border-box; transition: border-color 140ms ease, background 140ms ease; }
+.scan-input:focus { outline: none; border-color: rgba(var(--discipline-rgb),0.400); background: rgba(var(--discipline-rgb),0.040); }
+.scan-input::placeholder { color: var(--text-faint); }
+.scan-empty-msg { display: none; font-family: "IBM Plex Mono", monospace; font-size: 10px; color: rgba(156,45,43,0.800); letter-spacing: 0.06em; margin-bottom: 10px; }
+.scan-empty-msg.visible { display: block; }
+.scan-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.scan-output { position: sticky; top: 80px; }
+.scan-output-inner { padding: 20px 22px; border: 1px solid rgba(62,52,43,0.070); border-radius: 14px; background: rgba(62,52,43,0.014); min-height: 200px; }
+.scan-output-inner.has-result { border-color: rgba(var(--discipline-rgb),0.200); background: linear-gradient(160deg, rgba(var(--discipline-rgb),0.050) 0%, rgba(var(--discipline-rgb),0.015) 100%); }
+.scan-output-placeholder { margin: 0; font-size: 13px; color: var(--text-faint); line-height: 1.65; font-style: italic; }
+.scan-result-kicker { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--label-blue); margin: 0 0 14px; display: block; }
+.scan-result-row { display: grid; grid-template-columns: 100px 1fr; gap: 6px 12px; padding: 9px 0; border-bottom: 1px solid rgba(62,52,43,0.050); font-size: 13px; align-items: baseline; }
+.scan-result-row:last-of-type { border-bottom: none; }
+.scan-result-k { font-family: "IBM Plex Mono", monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-faint); }
+.scan-result-v { color: #56514a; line-height: 1.55; }
+.scan-signal-block { margin-top: 16px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; border: 1px solid rgba(var(--discipline-rgb),0.160); border-radius: 12px; background: rgba(var(--discipline-rgb),0.035); }
+.scan-signal-bar { width: 2px; border-radius: 2px; flex: 0 0 auto; align-self: stretch; background: linear-gradient(180deg, rgba(var(--discipline-rgb),0.700) 0%, rgba(var(--discipline-rgb),0.150) 100%); }
+.scan-signal-block p { margin: 0; font-size: 13px; color: #56514a; line-height: 1.65; }
+.scan-signal-block p strong { color: #292724; font-weight: 600; }
+.scan-result-cta { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(62,52,43,0.060); }
+
+@media (max-width: 920px) {
+      .site-nav-links a { padding: 6px 7px; font-size: 9.5px; }
+  .trilogy-card-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .artifact-preview-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .research-strip { grid-template-columns: 1fr; }
+  .research-strip-stats { flex-direction: row; flex-wrap: wrap; }
+  .trilogy-index-cover { height: 140px; }
+  .trilogy-index-footer { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .trilogy-index-ctas { flex-direction: column; width: 100%; }
+  .trilogy-index-ctas .btn { width: 100%; justify-content: center; }
+  .wrap { padding-top: 24px; }
+  header { flex-direction: column; align-items: flex-start; gap: 16px; padding-top: 24px; }
+  .top-cta { padding-top: 0; justify-content: flex-start; }
+  .site-nav-links { gap: 2px; }
+  .nav-short { display: inline; }
+  .nav-full { display: none; }
+  .site-nav-links a { padding: 6px 7px; font-size: 9px; }
+  .site-nav-brand { min-width: 0; overflow: hidden; }
+  .site-nav-name { overflow: hidden; text-overflow: ellipsis; }
+  .nav-how-full { display: none; }
+  .nav-how-short { display: inline; }
+  .fork-actions { flex-direction: column; }
+  .fork-actions .btn { width: 100%; text-align: center; justify-content: center; }
+  .hero-strip { grid-template-columns: 1fr !important; }
+  .hero-left { border-right: none; border-bottom: 1px solid var(--border-soft); padding: 28px 24px; }
+  .hero-right { padding: 24px; }
+  
+      .what-changes-head { flex-direction: column; }
+      .what-changes-grid { grid-template-columns: 1fr; }
+  
+    .label-row { flex-direction: column; align-items: flex-start; }
+  .label-note { white-space: normal; }
+  .snapshot-line { grid-template-columns: 1fr; gap: 2px; }
+  .snapshot-k { white-space: normal; }
+  .scan-output { position: static; }
+}
+@media (max-width: 600px) {
+  .scan-entry-card { width: 100% !important; }
+  .scan-layout-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
+  .artifact-preview-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 640px) {
+  [style*="grid-template-columns: 1fr 280px"] { grid-template-columns: 1fr !important; gap: 20px !important; }
+  .trilogy-card-grid { grid-template-columns: 1fr; }
+  .process-strip { grid-template-columns: 1fr; }
+  .fit-services-grid { grid-template-columns: 1fr; }
+  .trilogy-index-cover { height: 180px; }
+  .trilogy-index-stats { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+@media (max-width: 1080px) and (min-width: 721px) {
+  .offer-grid { grid-template-columns: 1fr 1fr !important; }
+  .scan-grid { grid-template-columns: 1fr !important; }
+  .scan-layout { gap: 16px; }
+  .scan-two-col { grid-template-columns: 1fr !important; gap: 16px; }
+  .scan-two-col .scan-entry-card { width: 100% !important; }
+  .scan-output { position: static; }
+}
+@media (max-width: 720px) {
+  .offer-grid { grid-template-columns: 1fr !important; }
+  .comparison-cards-grid { grid-template-columns: 1fr !important; }
+  @media (max-width: 860px) { .comparison-cards-grid { grid-template-columns: 1fr !important; } }
+  [style*="repeat(2, minmax(0,1fr))"] { grid-template-columns: 1fr !important; }
+  [style*="repeat(2,minmax(0,1fr))"] { grid-template-columns: 1fr !important; }
+  [style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns: repeat(2,1fr) !important; }
+  [style*="grid-template-columns:repeat(5,1fr)"] { grid-template-columns: repeat(2,1fr) !important; }
+}
+@media (max-width: 480px) {
+  [style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns: repeat(2,1fr) !important; }
+}
+
+/* Hero mobile fixes */
+@media (max-width: 920px) {
+  .hero-left { padding: 28px 22px !important; }
+  .hero-right { padding: 22px !important; }
+}
+@media (max-width: 720px) {
+  .orientation-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 860px) {
+  [style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns: repeat(2,1fr) !important; }
+}
+@media (max-width: 600px) {
+  .hero-btn-row { grid-template-columns: 1fr !important; }
+  .hero-stat-grid { gap: 6px !important; }
+  .hero-title { font-size: 1.65rem !important; }
+}
+    @media (max-width: 1080px) { .top-cta .btn { font-size: 9.5px; padding: 7px 10px; letter-spacing: 0.06em; padding-bottom: 7px; } }
+  
+    /* Footer styles */
+@media(max-width:600px){
+}
+  
+    /* ── Footer ── */
+    .site-footer{background:#f2efe8;border-top:1px solid var(--border-soft);}
+    .site-footer__inner{max-width:1120px;margin:0 auto;padding:48px 24px 32px;}
+    .site-footer__top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(100px,.85fr) minmax(130px,1.05fr) minmax(90px,.75fr) minmax(190px,1.3fr);gap:34px;padding-bottom:36px;border-bottom:1px solid var(--border-soft);}
+    .site-footer__eyebrow,.site-footer__heading{margin:0 0 18px;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.5;letter-spacing:0.18em;text-transform:uppercase;color:var(--label-blue);font-weight:600;}
+    .site-footer__eyebrow{margin-bottom:10px;font-size:11px;}
+    .site-footer__summary{margin:0 0 20px;max-width:34ch;font-size:13px;line-height:1.75;color:var(--text-faint);}
+    .site-footer__list a{font-size:13px;line-height:1.6;color:var(--text-faint);text-decoration:none;border-bottom:1px solid transparent;transition:color 140ms,border-color 140ms;}
+    .site-footer__list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+    .site-footer a:hover{color:#232321;border-bottom-color:rgba(62,52,43,0.240);}
+    .site-footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;}
+    .site-footer__bottom p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.6;letter-spacing:0.06em;color:var(--text-faint);}
+    @media(max-width:900px){.site-footer__top{grid-template-columns:1fr 1fr;gap:32px;}.site-footer__brand{grid-column:1/-1;}}
+    @media(max-width:640px){.site-footer__inner{padding:40px 20px 28px;}}
+  
+    /* ── Research pair cards (matches research.html format) ── */
+    .papers-pair-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .paper-pair-card { padding: 20px; border: 1px solid rgba(62,52,43,0.070); border-radius: 14px; background: rgba(62,52,43,0.018); overflow: auto; }
+    .extension-paper-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .extension-paper-title { margin: 0 0 4px; font-size: clamp(1.3rem, 1.1rem + 0.5vw, 1.75rem); font-weight: 700; color: #232321; letter-spacing: -0.035em; line-height: 1.15; }
+    .extension-paper-sub { margin: 0 0 16px; font-size: 13px; color: var(--text-faint); font-style: italic; letter-spacing: 0.01em; }
+    @media (max-width: 560px) { .papers-pair-grid { grid-template-columns: 1fr; } }
+  
+    #research-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    @media (max-width: 700px) { #research-pair { grid-template-columns: 1fr !important; } }
+    #research-pair .paper-pair-card { padding: 20px; border: 1px solid rgba(62,52,43,0.070); border-radius: 14px; background: rgba(62,52,43,0.018); overflow: auto; }
+  
+    .book-announce-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    @media (max-width:640px) { .book-announce-grid { grid-template-columns:1fr; } }
+  </style>
+<style id="canonical-footer-style">
+/* Canonical site footer - synchronized across all pages */
+.site-footer{background:#f2efe8;border-top:1px solid var(--border-soft);margin-top:0;}
+.site-footer__inner{max-width:1120px;margin:0 auto;padding:48px 24px 32px;}
+.site-footer__top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(100px,.85fr) minmax(130px,1.05fr) minmax(90px,.75fr) minmax(190px,1.3fr);gap:34px;padding-bottom:36px;border-bottom:1px solid var(--border-soft);align-items:start;}
+.site-footer__eyebrow,.site-footer__heading{margin:0 0 18px;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.5;letter-spacing:0.18em;text-transform:uppercase;color:var(--label-blue);font-weight:600;}
+.site-footer__eyebrow{margin-bottom:10px;font-size:11px;}
+.site-footer__summary{margin:0 0 20px;max-width:34ch;font-size:13px;line-height:1.75;color:var(--text-faint);}
+.site-footer__list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.site-footer__list a{font-size:13px;line-height:1.6;color:var(--text-faint);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:0;background:none;transition:color 140ms,border-color 140ms;}
+.site-footer__list a:hover{color:#232321;border-bottom-color:rgba(62,52,43,0.240);background:none;}
+.site-footer__email-address{font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.55;color:var(--text-dim);user-select:text;white-space:nowrap;overflow-wrap:normal;word-break:normal;}
+.site-footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px;}
+.site-footer__bottom p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.6;letter-spacing:0.06em;color:var(--text-faint);}
+@media(max-width:980px){.site-footer__top{grid-template-columns:1fr 1fr;gap:32px;}.site-footer__brand{grid-column:1/-1;}.site-footer__email-address{white-space:normal;overflow-wrap:anywhere;}}
+@media(max-width:640px){.site-footer__inner{padding:40px 20px 28px;}.site-footer__top{grid-template-columns:1fr;gap:28px;}.site-footer__brand{grid-column:auto;}}
+</style>
+<style data-jf-contact-style="1">
+/* Canonical on-site contact system */
+.jf-header-email{margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.04em;color:var(--text-faint);user-select:text;}
+.jf-header-email strong{color:var(--text-dim);font-weight:500;}
+.site-footer__email-address{font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.55;color:var(--text-dim);user-select:text;}
+.jf-contact-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,0.760);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px;}
+.jf-contact-overlay.is-open{display:flex;}
+.jf-contact-modal{width:min(620px,100%);max-height:92vh;overflow:hidden;background:#f5f1e9;border:1px solid rgba(var(--discipline-rgb),0.250);border-radius:20px;box-shadow:0 32px 90px rgba(0,0,0,0.680);display:flex;flex-direction:column;}
+.jf-contact-modal--brief{width:min(680px,100%);}
+.jf-contact-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:22px 24px 18px;border-bottom:1px solid rgba(62,52,43,0.070);background:linear-gradient(135deg,rgba(var(--discipline-rgb),0.055),rgba(62,52,43,0.008));}
+.jf-contact-kicker{display:block;margin-bottom:5px;font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--label-blue);}
+.jf-contact-title{margin:0;font-size:20px;line-height:1.2;color:#232321;letter-spacing:-.03em;}
+.jf-contact-close{width:34px;height:34px;border-radius:999px;border:1px solid rgba(62,52,43,0.100);background:rgba(62,52,43,0.050);color:var(--text-faint);font-size:20px;line-height:1;cursor:pointer;flex:0 0 auto;}
+.jf-contact-close:hover{background:rgba(62,52,43,0.100);color:#232321;}
+.jf-contact-scroll{overflow-y:auto;padding:20px 24px 24px;}
+.jf-contact-intro{margin:0 0 18px;color:var(--text-dim);font-size:13px;line-height:1.7;}
+.jf-contact-fallback{margin:-4px 0 18px;padding:10px 12px;border:1px solid rgba(62,52,43,0.060);border-radius:10px;background:rgba(62,52,43,0.015);font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--text-faint);line-height:1.55;}
+.jf-contact-fallback strong{color:var(--text-dim);font-weight:500;user-select:text;}
+.jf-contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.jf-contact-field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;}
+.jf-contact-field--full{grid-column:1/-1;}
+.jf-contact-label{font-size:12px;font-weight:600;color:#292724;}
+.jf-contact-label span{font-weight:400;color:var(--text-faint);}
+.jf-contact-input,.jf-contact-textarea{width:100%;border:1px solid rgba(62,52,43,0.100);border-radius:10px;background:rgba(62,52,43,0.035);color:#232321;font:inherit;font-size:13px;line-height:1.55;padding:10px 12px;transition:border-color 140ms,background 140ms;}
+.jf-contact-textarea{resize:vertical;min-height:118px;}
+.jf-contact-input:focus,.jf-contact-textarea:focus{outline:none;border-color:rgba(var(--discipline-rgb),0.480);background:rgba(var(--discipline-rgb),0.035);box-shadow:0 0 0 3px rgba(0,0,0,0.080);}
+.jf-contact-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px;}
+.jf-contact-submit{appearance:none;border:1px solid rgba(var(--discipline-rgb),0.350);border-radius:11px;background:rgba(var(--discipline-rgb),0.090);color:var(--cta-blue);font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:12px 18px;cursor:pointer;}
+.jf-contact-submit:hover{background:rgba(var(--discipline-rgb),0.150);border-color:rgba(var(--discipline-rgb),0.520);}
+.jf-contact-submit[disabled]{opacity:.55;cursor:wait;}
+.jf-contact-status{min-height:18px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--text-faint);line-height:1.5;}
+.jf-contact-status.is-success{color:#28603a;}
+.jf-contact-status.is-error{color:#9a302d;}
+.jf-contact-success{display:none;padding:28px 24px 32px;text-align:center;}
+.jf-contact-success.is-visible{display:block;}
+.jf-contact-success h3{margin:0 0 8px;color:#232321;font-size:20px;letter-spacing:-.03em;}
+.jf-contact-success p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.7;}
+.jf-brief-question{padding:14px 0;border-top:1px solid rgba(62,52,43,0.060);}
+.jf-brief-question:first-of-type{border-top:none;}
+.jf-brief-num{display:inline-flex;margin-right:7px;font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--label-blue);letter-spacing:.12em;}
+@media(max-width:640px){.jf-contact-overlay{padding:10px;align-items:flex-end}.jf-contact-modal{max-height:94vh;border-radius:18px 18px 12px 12px}.jf-contact-head{padding:18px 18px 15px}.jf-contact-scroll{padding:18px}.jf-contact-grid{grid-template-columns:1fr}.jf-contact-field--full{grid-column:auto}.jf-header-email{font-size:9.5px}}
+</style><style>
+/* === Canonical mobile reading mode - 2026-08 responsive audit === */
+@media (max-width: 760px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  .wrap { width: 100%; max-width: 100%; padding-left: 16px !important; padding-right: 16px !important; }
+  main, section, article, .card { min-width: 0; max-width: 100%; }
+  img, svg, video, iframe { max-width: 100%; height: auto; }
+  h1, h2, h3, p, li, a, span { overflow-wrap: anywhere; }
+
+  /* Major desktop/tablet grids become a vertical reading sequence on phones. */
+  .jf-mobile-stack { grid-template-columns: minmax(0, 1fr) !important; }
+  .jf-mobile-stack > * { min-width: 0 !important; max-width: 100%; grid-column: auto !important; }
+
+  /* Hero/card spacing: retain hierarchy without desktop-sized gutters. */
+  .hero-left, .hero-right, .card-body, .book-card-right, .paper-block, .rc-body,
+  [class*="hero-left"], [class*="hero-right"] { padding-left: 18px !important; padding-right: 18px !important; }
+  .hero-strip, .method-hero, .trilogy-hero, .scan-page-hero { max-width: 100%; }
+
+  /* Primary header: buttons wrap rather than forcing page width. */
+  header { max-width: 100%; }
+  .top-cta { width: 100%; max-width: 100%; justify-content: flex-start !important; flex-wrap: wrap !important; gap: 6px !important; }
+  .top-cta .btn, .top-cta a { max-width: 100%; }
+
+  /* Sticky navigation stays usable without widening the viewport. */
+  .site-nav { max-width: 100vw; overflow: hidden; padding-left: 12px !important; padding-right: 12px !important; }
+  .site-nav-inner { max-width: 100%; min-width: 0; gap: 8px !important; }
+  .site-nav-brand { flex: 0 0 auto; min-width: 38px; }
+  .site-nav-name { display: none !important; }
+  .site-nav-links { flex: 1 1 auto; min-width: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; justify-content: flex-start !important; }
+  .site-nav-links::-webkit-scrollbar { display: none; }
+  .site-nav-links a { flex: 0 0 auto; white-space: nowrap; }
+
+  /* Long action rows become readable button stacks when space is tight. */
+  .actions, .cta-bar, .book-entry-links { max-width: 100%; }
+  .btn-full { width: 100%; }
+
+  /* Tables/legend-like grids tagged during audit become cards instead of squeezed columns. */
+  .jf-mobile-stack[data-mobile-grid="table"] { gap: 6px !important; }
+  .jf-mobile-stack[data-mobile-grid="table"] > * { border-right: none !important; }
+}
+
+@media (max-width: 520px) {
+  .wrap { padding-left: 14px !important; padding-right: 14px !important; }
+  .btn { white-space: normal !important; text-align: center; line-height: 1.25 !important; }
+  .section-divider-label { white-space: normal !important; text-align: center; }
+  .label-note, .books-spine-label-text { white-space: normal !important; max-width: 100% !important; }
+}
+</style><style data-jf-global-polish="1">
+/* Canonical site chrome - final consistency pass */
+header{margin-bottom:32px!important;}
+header h1{font-size:clamp(1.1rem,1rem + .5vw,1.35rem)!important;font-weight:700!important;letter-spacing:-.03em!important;line-height:1.15!important;}
+.top-cta{display:flex!important;gap:6px!important;align-items:center!important;flex-wrap:wrap!important;justify-content:flex-end!important;padding-top:40px!important;row-gap:6px!important;}
+.btn{font-weight:500!important;}
+.btn-primary{box-shadow:inset 0 1px 0 rgba(62,52,43,0.040);}
+.site-nav-links .nav-email{cursor:pointer;}
+.jf-header-email{line-height:1.5;}
+@media(max-width:920px){header{margin-bottom:32px!important}.top-cta{justify-content:flex-start!important;padding-top:0!important;}}
+@media(max-width:600px){.top-cta{width:100%;}.top-cta .btn{min-height:38px;}}
+
+/* Canonical shared chrome - verified final pass */
+.avatar-link{display:inline-flex!important;border-bottom:none!important;border-radius:0!important;flex:0 0 auto!important;padding:0!important;background:transparent!important;}
+.avatar-link:hover{background:transparent!important;}
+.avatar-link:focus-visible{outline:2px solid var(--focus-ring)!important;outline-offset:4px!important;background:transparent!important;}
+.site-nav-links a{letter-spacing:.1em!important;}
+.btn{cursor:pointer!important;transition:transform 140ms ease,background-color 140ms ease,border-color 140ms ease,box-shadow 140ms ease!important;}
+.btn-primary{box-shadow:inset 0 1px 0 rgba(62,52,43,0.040)!important;}
+</style>
+<style id="jf-canonical-chrome-v2">
+/* Canonical site chrome - shared verbatim across every live page. */
+.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(252,251,248,0.940);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border-bottom:1px solid var(--border-soft);padding:0 24px;transform:translateY(-100%);transition:transform 280ms cubic-bezier(.4,0,.2,1),opacity 280ms ease;opacity:0}
+.site-nav.nav-visible{transform:translateY(0);opacity:1}
+.site-nav-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.site-nav-brand{display:flex;align-items:center;gap:12px;min-width:0;border-bottom:none;padding-bottom:0;overflow:hidden;flex:0 0 auto}
+.site-nav-brand:hover{background:transparent}
+.nav-avatar{width:38px;height:38px;border-radius:0!important;object-fit:contain;object-position:center;flex:0 0 auto;border:none!important;background:transparent}
+.site-nav-name{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#232321;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-nav-links{display:flex;align-items:center;gap:14px;min-width:0}
+.site-nav-links a{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);border-bottom:none;padding:6px 4px;white-space:nowrap;transition:color 160ms ease}
+.site-nav-links a:hover,.site-nav-links a[aria-current="page"]{color:#232321}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:40px 0 24px;border-bottom:1px solid var(--border-soft);margin-bottom:32px}
+.h-left{display:flex;align-items:flex-start;gap:20px;min-width:0}
+.avatar-link{display:inline-flex;border-bottom:none;border-radius:999px;flex:0 0 auto}
+.avatar-link:hover{background:transparent;transform:translateY(-1px)}
+.avatar-link:focus-visible{background:transparent;outline:2px solid var(--focus-ring);outline-offset:4px;border-radius:999px}
+.avatar{width:80px;height:80px;border-radius:0!important;object-fit:contain;object-position:center;flex:0 0 auto;border:none!important;background:transparent}
+header h1{margin:0;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);font-weight:600;letter-spacing:-.03em;line-height:1.15;overflow-wrap:anywhere}
+.h-sub{margin-top:5px;font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--text-faint);text-transform:uppercase;letter-spacing:.16em}
+.h-pill{margin-top:10px;display:inline-flex;align-items:center;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:rgba(62,52,43,0.015);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.06em;color:var(--text-dim);line-height:1.4}
+.top-cta{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;padding-top:40px;row-gap:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;border:1px solid var(--accent);background:rgba(62,52,43,0.018);color:#232321;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;text-decoration:none;line-height:1;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap;border-bottom:none;cursor:pointer;transition:transform 140ms ease,background-color 140ms ease,border-color 140ms ease,box-shadow 140ms ease}
+.btn:not(.btn-large){padding:9px 14px}
+.btn:hover{background:rgba(62,52,43,0.050);border-bottom:none;transform:translateY(-1px);box-shadow:0 4px 12px rgba(47,38,28,0.058)}
+.btn-primary{color:var(--cta-blue);border-color:rgba(var(--discipline-rgb),0.320);background:rgba(var(--discipline-rgb),0.080);box-shadow:inset 0 1px 0 rgba(62,52,43,0.040)}
+.btn-primary:hover{background:rgba(var(--discipline-rgb),0.140);border-color:rgba(var(--discipline-rgb),0.500)}
+.site-footer{background:#f2efe8;border-top:1px solid var(--border-soft);margin-top:64px}
+.site-footer__inner{max-width:1120px;margin:0 auto;padding:48px 24px 32px}
+.site-footer__top{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(100px,.85fr) minmax(130px,1.05fr) minmax(90px,.75fr) minmax(190px,1.3fr);gap:34px;padding-bottom:36px;border-bottom:1px solid var(--border-soft)}
+.site-footer__eyebrow,.site-footer__heading{margin:0 0 18px;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:var(--label-blue);font-weight:600}
+.site-footer__eyebrow{margin-bottom:10px;font-size:11px}
+.site-footer__summary{margin:0 0 20px;max-width:34ch;font-size:13px;line-height:1.75;color:var(--text-faint)}
+.site-footer__list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.site-footer__list a{font-size:13px;line-height:1.6;color:var(--text-faint);text-decoration:none;border-bottom:1px solid transparent;transition:color 140ms,border-color 140ms}
+.site-footer a:hover{color:#232321;border-bottom-color:rgba(62,52,43,0.240)}
+.site-footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:24px}
+.site-footer__bottom p{margin:0;font-family:"IBM Plex Mono",monospace;font-size:10px;line-height:1.6;letter-spacing:.06em;color:var(--text-faint)}
+@media(max-width:1080px){.top-cta .btn{font-size:9.5px;letter-spacing:.06em}}
+@media(max-width:920px){
+  .site-nav{padding:0 14px}.site-nav-inner{gap:10px}.site-nav-name{display:none!important}.site-nav-brand{min-width:38px}
+  .site-nav-links{flex:1 1 auto;gap:2px;justify-content:flex-start!important;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}.site-nav-links::-webkit-scrollbar{display:none}.site-nav-links a{padding:6px 7px;font-size:9px}
+  header{flex-direction:column;align-items:flex-start;gap:16px;padding-top:24px}.top-cta{justify-content:flex-start;padding-top:0}
+  .site-footer__top{grid-template-columns:1fr 1fr;gap:32px}.site-footer__brand{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .site-footer__inner{padding:40px 20px 28px}.site-footer__top{grid-template-columns:1fr;gap:28px}.site-footer__brand{grid-column:auto}
+  .site-footer__bottom{align-items:flex-start;flex-direction:column}
+  .top-cta{width:100%}.top-cta .btn{flex:1 1 auto;min-width:max-content}
+}
+</style>
+<style>
+/* Canonical Proofs dropdown */
+.jf-proof-menu{position:relative;display:inline-flex;align-items:center;}
+.jf-proof-menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;}
+.jf-proof-menu summary::-webkit-details-marker{display:none;}
+.jf-proof-menu summary::after{content:"⌄";font-size:.82em;opacity:.65;transform:translateY(-1px);}
+.jf-proof-menu__panel{display:none;position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);min-width:220px;padding:8px;background:#f5f1e9;border:1px solid rgba(62,52,43,0.110);border-radius:12px;box-shadow:0 18px 45px rgba(47,38,28,0.130);z-index:1000;}
+.jf-proof-menu:hover .jf-proof-menu__panel,.jf-proof-menu:focus-within .jf-proof-menu__panel,.jf-proof-menu[open] .jf-proof-menu__panel{display:block;}
+.jf-proof-menu__panel a{display:block!important;padding:9px 11px!important;border-radius:7px!important;border:0!important;text-decoration:none!important;font-family:'IBM Plex Mono',monospace!important;font-size:10px!important;letter-spacing:.04em!important;text-transform:none!important;color:var(--text-dim)!important;white-space:nowrap!important;}
+.jf-proof-menu__panel a:hover,.jf-proof-menu__panel a:focus{background:rgba(var(--discipline-rgb),0.090)!important;color:#292724!important;}
+.jf-proof-menu__panel a:first-child{color:var(--cta-blue)!important;border-bottom:1px solid rgba(62,52,43,0.060)!important;margin-bottom:4px!important;border-radius:7px 7px 3px 3px!important;}
+.site-nav-links .jf-proof-menu summary{font:inherit;color:inherit;padding:0;}
+.top-cta .jf-proof-menu summary{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border:1px solid rgba(62,52,43,0.130);border-radius:8px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim);background:rgba(62,52,43,0.020);}
+.top-cta .jf-proof-menu.is-current summary{border-color:rgba(var(--discipline-rgb),0.350);color:var(--cta-blue);background:rgba(var(--discipline-rgb),0.080);}
+.site-nav-links .jf-proof-menu.is-current summary{color:var(--cta-blue);}
+@media(max-width:760px){
+  .jf-proof-menu__panel{left:0;transform:none;min-width:210px;top:calc(100% + 6px);}
+  .top-cta .jf-proof-menu__panel{left:auto;right:0;}
+}
+/* Proof hub */
+.proof-hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 28px;}
+.proof-hub-card{display:flex;flex-direction:column;min-width:0;padding:22px;border:1px solid rgba(62,52,43,0.090);border-radius:16px;background:rgba(62,52,43,0.018);}
+.proof-hub-card__index{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--label-blue);margin-bottom:10px;}
+.proof-hub-card h3{font-size:22px;line-height:1.15;margin:0 0 7px;color:#292724;}
+.proof-hub-card__class{font-family:'IBM Plex Mono',monospace;font-size:10px;line-height:1.5;color:var(--text-faint);margin-bottom:15px;}
+.proof-hub-card__diag{font-size:14px;line-height:1.68;color:var(--text-dim);margin:0 0 14px;}
+.proof-hub-card__meta{font-size:12px;line-height:1.55;color:var(--text-faint);margin:0 0 18px;}
+.proof-hub-card .btn{margin-top:auto;align-self:flex-start;}
+.proof-context{margin:0 0 22px;padding:16px 18px;border:1px solid rgba(var(--discipline-rgb),0.120);border-radius:12px;background:rgba(var(--discipline-rgb),0.025);font-size:13px;line-height:1.65;color:var(--text-dim);}
+.proof-breadcrumb{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:12px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);}
+.proof-breadcrumb a{color:var(--cta-blue);text-decoration:none;}
+.related-proofs{margin:28px 0 10px;padding:22px;border:1px solid rgba(62,52,43,0.080);border-radius:16px;background:rgba(62,52,43,0.015);}
+.related-proofs h2{font-size:18px;margin:0 0 14px;}
+.related-proofs__links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.related-proofs__links a{display:block;padding:13px 14px;border:1px solid rgba(62,52,43,0.080);border-radius:10px;text-decoration:none;color:var(--text-dim);font-size:13px;}
+.related-proofs__links a:hover{border-color:rgba(var(--discipline-rgb),0.250);color:#292724;}
+@media(max-width:800px){.proof-hub-grid{grid-template-columns:1fr}.related-proofs__links{grid-template-columns:1fr}.proof-hub-card .btn{width:100%;justify-content:center;}}
+</style><style>
+/* Proof dropdown trigger refinement */
+.jf-proof-menu__trigger{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;text-decoration:none!important;}
+.jf-proof-menu__trigger::after{content:"⌄";font-size:.82em;opacity:.65;transform:translateY(-1px);}
+.site-nav-links .jf-proof-menu__trigger{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-faint);border-bottom:none;padding:6px 4px;}
+.site-nav-links .jf-proof-menu.is-current .jf-proof-menu__trigger{color:var(--cta-blue);}
+.top-cta .jf-proof-menu__trigger{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border:1px solid rgba(62,52,43,0.130);border-radius:8px;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim);background:rgba(62,52,43,0.020);}
+.top-cta .jf-proof-menu.is-current .jf-proof-menu__trigger{border-color:rgba(var(--discipline-rgb),0.350);color:var(--cta-blue);background:rgba(var(--discipline-rgb),0.080);}
+@media(max-width:760px){.jf-proof-menu__panel{display:none!important}.jf-proof-menu__trigger::after{display:none}.site-nav-links .jf-proof-menu__trigger{padding:6px 7px;font-size:9px}.top-cta .jf-proof-menu__trigger{font-size:9px}}
+</style>
+<style id="jf-proof-hover-bridge">
+@media (min-width:761px){
+  .jf-proof-menu__panel::before{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:-12px;
+    height:12px;
+  }
+}
+</style>
+<style id="jf-footer-final">
+/* Canonical footer - final, identical on every page (overrides earlier footer rules) */
+.site-footer{background:#f2efe8!important;border-top:1px solid var(--border-soft)!important;line-height:1.65!important;}
+.site-footer__inner{max-width:1120px!important;margin:0 auto!important;padding:48px 24px 32px!important;}
+.site-footer__top{display:grid!important;grid-template-columns:minmax(0,1.75fr) minmax(100px,.85fr) minmax(130px,1.05fr) minmax(90px,.75fr) minmax(190px,1.3fr)!important;gap:34px!important;padding-bottom:36px!important;border-bottom:1px solid var(--border-soft)!important;align-items:start!important;}
+.site-footer__brand{grid-column:auto!important;}
+.site-footer__eyebrow,.site-footer__heading{margin:0 0 18px!important;font-family:"IBM Plex Mono",monospace!important;font-size:10px!important;line-height:1.5!important;letter-spacing:.18em!important;text-transform:uppercase!important;color:var(--label-blue)!important;font-weight:600!important;}
+.site-footer__eyebrow{margin-bottom:10px!important;font-size:11px!important;}
+.site-footer__summary{margin:0 0 20px!important;max-width:34ch!important;font-size:13px!important;line-height:1.75!important;color:var(--text-faint)!important;}
+.site-footer__list{list-style:none!important;margin:0!important;padding:0!important;display:grid!important;gap:12px!important;}
+.site-footer__list a{font-size:13px!important;line-height:1.6!important;color:var(--text-faint)!important;text-decoration:none!important;border-bottom:1px solid transparent!important;padding-bottom:0!important;background:none!important;}
+.site-footer__list a:hover{color:#232321!important;border-bottom-color:rgba(62,52,43,0.240)!important;}
+.site-footer__email-address{font-family:"IBM Plex Mono",monospace!important;font-size:11px!important;line-height:1.55!important;color:var(--text-dim)!important;white-space:nowrap!important;}
+.site-footer__bottom{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;flex-wrap:wrap!important;padding-top:24px!important;}
+.site-footer__bottom p{margin:0!important;font-family:"IBM Plex Mono",monospace!important;font-size:10px!important;line-height:1.6!important;letter-spacing:.06em!important;color:var(--text-faint)!important;}
+@media(max-width:980px){.site-footer__top{grid-template-columns:1fr 1fr!important;gap:32px!important;}.site-footer__brand{grid-column:1/-1!important;}.site-footer__email-address{white-space:normal!important;overflow-wrap:anywhere!important;}}
+@media(max-width:640px){.site-footer__inner{padding:40px 20px 28px!important;}.site-footer__top{grid-template-columns:1fr 1fr!important;gap:28px 20px!important;}.site-footer__bottom{flex-direction:column!important;align-items:flex-start!important;}}
+</style>
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="./assets/styles/navigation.css">
+<script src="./assets/scripts/navigation.js" defer></script>
+<link rel="stylesheet" href="./assets/styles/professional-light.css">
+<link rel="stylesheet" href="./assets/styles/interactions.css">
+<script src="./assets/scripts/author-header.js" defer></script>
+<link rel="stylesheet" href="./assets/styles/site-system.css">
+<link rel="stylesheet" href="./assets/styles/discipline-themes.css">
+<link rel="stylesheet" href="./assets/styles/editorial-overviews.css">
+<meta property="og:site_name" content="Jamie Forrester">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Professional Practice | Jamie Forrester">
+<meta property="og:description" content="Independent structural diagnosis for recurring organisational failure. Fixed-scope written engagements. Establish why previous fixes haven’t held before funding another.">
+<meta property="og:url" content="https://www.jamieforrester.com/practice.html">
+<meta property="og:image" content="https://www.jamieforrester.com/assets/images/editorial/practice-blue.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="397">
+<meta property="og:image:alt" content="Professional Practice | Jamie Forrester">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Professional Practice | Jamie Forrester">
+<meta name="twitter:description" content="Independent structural diagnosis for recurring organisational failure. Fixed-scope written engagements. Establish why previous fixes haven’t held before funding another.">
+<meta name="twitter:image" content="https://www.jamieforrester.com/assets/images/editorial/practice-blue.jpg">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand brand-lockup" href="index.html"><span class="brand-mark"><img src="./assets/images/branding/jf-monogram-black.webp" alt="" width="900" height="994"></span><span class="brand-text"><span class="brand-name">Jamie Forrester</span><span class="brand-role">Author &amp; Independent Systems Architect</span></span></a>
+    <nav class="main-nav" aria-label="Primary navigation"><a href="./books.html">Books</a><div class="nav-group"><a href="./practice.html" aria-current="page">Practice</a><details class="nav-disclosure"><summary class="nav-toggle" aria-label="Show Practice pages"><span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-dropdown"><a href="./practice.html" aria-current="page">Overview</a><a href="./services.html">Services</a><a href="./how-it-works.html">How it works</a><a href="./method.html">Method</a><a href="./examples.html">Proofs</a><a href="./diagnostic-scan.html">60-Second Scan</a><a href="./products.html">Tools</a></div></details></div><div class="nav-group"><a href="./research.html">Research</a><details class="nav-disclosure"><summary class="nav-toggle" aria-label="Show Research pages"><span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-dropdown"><a href="./research.html">Overview</a><a href="./research.html#paper-selector">Published papers</a><a href="./trilogy.html">Diagnostic Lens Trilogy</a><a href="./research.html#taxonomy-paper">Diagnostic Taxonomy</a><a href="./research.html#foundations">Frameworks</a><p class="nav-label">Individual frameworks</p><a href="./research.html#scan-framework">60-Second Scan framework</a><a href="./research.html#grammar-kernel">Grammar Kernel</a><a href="./research.html#universal-formula">Universal Formula</a></div></details></div><a href="./about.html">About</a><a data-jf-contact="1" data-jf-subject="Website enquiry" href="mailto:hello@jamieforrester.com">Contact</a></nav>
+  </div>
+</header>
+<div class="author-compact-header" aria-hidden="true" inert>
+  <div class="wrap compact-inner">
+    <a class="brand compact-brand" href="./index.html" aria-label="Jamie Forrester, home"><span class="brand-mark compact-mark"><img src="./assets/images/branding/jf-monogram-black.webp" alt="" width="900" height="994"></span><span class="compact-name">Jamie Forrester</span></a>
+    <nav class="main-nav compact-nav" aria-label="Compact navigation"><a href="./books.html">Books</a><div class="nav-group"><a href="./practice.html" aria-current="page">Practice</a><details class="nav-disclosure"><summary class="nav-toggle" aria-label="Show Practice pages"><span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-dropdown"><a href="./practice.html" aria-current="page">Overview</a><a href="./services.html">Services</a><a href="./how-it-works.html">How it works</a><a href="./method.html">Method</a><a href="./examples.html">Proofs</a><a href="./diagnostic-scan.html">60-Second Scan</a><a href="./products.html">Tools</a></div></details></div><div class="nav-group"><a href="./research.html">Research</a><details class="nav-disclosure"><summary class="nav-toggle" aria-label="Show Research pages"><span class="nav-chevron" aria-hidden="true"></span></summary><div class="nav-dropdown"><a href="./research.html">Overview</a><a href="./research.html#paper-selector">Published papers</a><a href="./trilogy.html">Diagnostic Lens Trilogy</a><a href="./research.html#taxonomy-paper">Diagnostic Taxonomy</a><a href="./research.html#foundations">Frameworks</a><p class="nav-label">Individual frameworks</p><a href="./research.html#scan-framework">60-Second Scan framework</a><a href="./research.html#grammar-kernel">Grammar Kernel</a><a href="./research.html#universal-formula">Universal Formula</a></div></details></div><a href="./about.html">About</a><a data-jf-contact="1" data-jf-subject="Website enquiry" href="mailto:hello@jamieforrester.com">Contact</a></nav>
+  </div>
+</div>
+<div class="wrap site-content">
+
+<main id="main" role="main">
+<!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+<section aria-label="Primary summary" class="hero-strip jf-mobile-stack" style="display:grid; grid-template-columns:1.15fr 0.85fr;">
+<div class="hero-left" style="padding:44px 36px 44px 44px;">
+<div class="eyebrow" style="display:flex; align-items:center; gap:10px; margin-bottom:20px;">
+          Independent Systems Architect
+          <span style="flex:1; height:1px; background:linear-gradient(90deg,rgba(var(--discipline-rgb),0.300),transparent); display:block;"></span>
+</div>
+<h1 class="site-page-title hero-title">Before you fund another fix, establish why the last ones didn’t hold.</h1>
+<p class="hero-sub" style="margin-bottom:24px; font-size:clamp(0.82rem,0.78rem+0.12vw,0.92rem);">When the same problem keeps coming back, adding people, process or tools often doesn’t fix it. I find the structural cause and set out what has to change before the next intervention.</p>
+<p class="hero-sub" style="margin-bottom:24px; font-size:clamp(0.82rem,0.78rem+0.12vw,0.92rem);"><strong>Independent diagnosis and redesign, delivered in writing.</strong> Redesign only once the diagnosis holds. Fixed scope and fee. No implementation or retainers.</p>
+<div style="display:flex; gap:10px; flex-wrap:wrap;">
+<a class="btn btn-primary btn-large" data-jf-brief="1" href="mailto:hello@jamieforrester.com?subject=Five-Line%20Brief">Send five-line brief</a>
+<a class="btn btn-large" data-jf-contact="1" data-jf-subject="Website enquiry: Index" href="mailto:hello@jamieforrester.com">Contact</a>
+</div>
+</div>
+<!-- Profile photo -->
+<div class="overview-identity" style="display:flex; flex-direction:column; align-items:center; justify-content:flex-start; padding:36px 36px; background:rgba(47,38,28,0.058); border-left:1px solid rgba(62,52,43,0.060);">
+<img alt="Jamie Forrester" src="./assets/images/branding/jamie-forrester-profile-cream.jpg" width="769" height="800" style="width:100%; max-width:230px; height:auto; aspect-ratio:1; object-fit:cover; border-radius:50%; border:1px solid rgba(var(--discipline-rgb),0.180); box-shadow:0 16px 48px rgba(47,38,28,0.130), 0 0 0 1px rgba(0,0,0,0.080); display:block;"/>
+<p style="margin:16px 0 0; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.18em; text-transform:uppercase; color:var(--text-faint); text-align:center;">Jamie Forrester</p>
+<p style="margin:4px 0 4px; font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.12em; text-transform:uppercase; color:var(--label-blue); text-align:center;">Independent Systems Architect</p>
+<p style="margin:0 0 12px; font-family:'IBM Plex Mono',monospace; font-size:8.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-faint); text-align:center;">Edinburgh, Scotland</p>
+<p style="margin:0; font-size:12.5px; color:var(--text-dim); line-height:1.65; text-align:center; max-width:34ch;">Structural diagnosis and redesign informed by published research, a complete Diagnostic Taxonomy and three public-evidence proof sets.</p>
+</div>
+</section>
+<nav class="overview-jump-nav" aria-label="Explore the practice">
+  <h2>Explore the practice</h2>
+  <div class="overview-jump-grid">
+    <a href="#practice-fit"><span class="overview-jump-number" aria-hidden="true">01</span><span>Is this right for you?</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+    <a href="#practice-diagnostic-system"><span class="overview-jump-number" aria-hidden="true">02</span><span>The diagnostic system</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+    <a href="#practice-services"><span class="overview-jump-number" aria-hidden="true">03</span><span>Services and fees</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+    <a href="#practice-proofs"><span class="overview-jump-number" aria-hidden="true">04</span><span>Public proof sets</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+    <a href="#practice-scan"><span class="overview-jump-number" aria-hidden="true">05</span><span>60-second scan</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+    <a href="#practice-start"><span class="overview-jump-number" aria-hidden="true">06</span><span>How to start</span><span class="overview-jump-arrow" aria-hidden="true">↓</span></a>
+  </div>
+</nav>
+<section aria-label="Independence" class="jf-mobile-stack" style="display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center; margin:0 0 56px; padding:22px 28px; border:1px solid rgba(35,35,33,.18); border-left:2px solid rgba(35,35,33,.18); border-radius:16px; background:rgba(var(--discipline-rgb),0.025);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--label-blue);">Independent by design</div>
+<p style="margin:0; font-size:14px; color:var(--text-dim); line-height:1.7;">I don’t implement, manage change or take retainers. <strong style="color:var(--text-main); font-weight:600;">Nothing I earn depends on carrying out what the diagnosis recommends.</strong> The findings can also contradict the explanation you started with.</p>
+</section>
+<!-- ═══════════════════════════════════════════
+         PIPELINE - what happens start to finish
+    ═══════════════════════════════════════════ -->
+<div class="section-divider" id="practice-fit"><h2 class="section-divider-label">Is this right for you?</h2></div>
+<section class="practice-fit-compact" aria-labelledby="practice-fit">
+  <div class="practice-fit-column">
+    <h3>A good fit</h3>
+    <ul>
+      <li>The same problem returns despite repeated fixes, more people, tools or process.</li>
+      <li>Teams disagree about the cause, while founders or staff hold the system together through workarounds.</li>
+      <li>You are considering another major intervention without evidence of what needs to change first.</li>
+    </ul>
+  </div>
+  <div class="practice-fit-column">
+    <h3>Not a good fit</h3>
+    <ul>
+      <li>You need code debugging, a technical audit or live incident response.</li>
+      <li>You need implementation, change management or generic strategy advice.</li>
+      <li>The problem is isolated, or the governing cause is already established and you only need execution.</li>
+    </ul>
+  </div>
+</section>
+<div class="section-divider" id="practice-diagnostic-system"><h2 class="section-divider-label">The diagnostic system</h2></div>
+<section style="margin-bottom:56px;">
+<div class="jf-mobile-stack" style="display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start;">
+<div>
+<h2 style="margin:0 0 10px; font-size:clamp(1.2rem,1.05rem+0.5vw,1.5rem); font-weight:700; color:#232321; letter-spacing:-0.03em; line-height:1.2;">Nine failure classes. 54 subtypes. No classification without evidence.</h2>
+<p style="margin:0 0 16px; font-size:14px; color:var(--text-dim); line-height:1.7;">The Five-Line Brief checks whether a problem may warrant structural diagnosis. It isn’t a diagnosis.</p>
+<p style="margin:0 0 20px; font-size:13.5px; color:var(--text-faint); line-height:1.7;">During an engagement, the evidence is tested against defined failure conditions. A subtype is assigned only when those conditions are supported. The method does not force a classification.</p>
+<div style="display:flex; gap:10px; flex-wrap:wrap;">
+<a class="btn btn-primary" data-jf-contact="1" data-jf-subject="Full Taxonomy request" href="mailto:hello@jamieforrester.com">REQUEST FULL TAXONOMY →</a>
+<a class="link-blue" data-jf-contact="1" data-jf-subject="Full Taxonomy request" href="mailto:hello@jamieforrester.com" style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.06em; align-self:center;">9 classes · 54 subtypes →</a>
+</div>
+</div>
+<div class="jf-mobile-stack" style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px;">
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 1</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">External Constraint</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 2</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Scaling Failure</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 3</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Founding Model</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 4</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Boundary Failure</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 5</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Governance Failure</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 6</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Incentive Misalignment</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 7</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Human-System Interface</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 8</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Transition &amp; Migration</div>
+</div>
+<div class="motion-card" style="padding:12px 14px; border:1px solid rgba(62,52,43,0.070); border-radius:10px; background:rgba(62,52,43,0.018);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:var(--label-blue); margin-bottom:5px;">Class 9</div>
+<div style="font-size:12px; font-weight:600; color:#292724; line-height:1.3;">Governance Compression</div>
+</div>
+</div>
+</div>
+</section>
+<div class="section-divider" id="practice-services"><h2 class="section-divider-label">Services and fees</h2></div>
+<section aria-label="Core offerings" class="offer-hero card" style="margin-bottom:56px;">
+<div style="margin-bottom:20px;">
+<h2 style="margin:0 0 6px; font-size:clamp(1.2rem,1.05rem+0.5vw,1.5rem); font-weight:700; color:#232321; letter-spacing:-0.03em;">Three distinct written engagements. Fixed fees. Defined deliverables.</h2>
+<p style="margin:0; font-size:14px; color:var(--text-dim); line-height:1.65;">The Diagnostic Artifact is the principal engagement for recurring organisational failure. The Structural Lens maps how one specific problem, system or method is built. Full Structural Engagement adds the replacement specification when justified.</p>
+</div>
+<div class="comparison-cards-grid jf-mobile-stack" data-mobile-grid="table" style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-bottom:14px;">
+<!-- Structural Lens Brief -->
+<div class="motion-card" style="border:1px solid rgba(35,35,33,.18); border-radius:16px; overflow:hidden; background:linear-gradient(160deg,rgba(var(--discipline-rgb),0.055) 0%,rgba(var(--discipline-rgb),0.015) 50%,transparent 100%); position:relative; display:flex; flex-direction:column;">
+<div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,rgba(var(--discipline-rgb),0.550) 40%,rgba(var(--discipline-rgb),0.800) 60%,transparent);opacity:0.75;"></div>
+<div style="padding:16px 20px 12px; border-bottom:1px solid rgba(35,35,33,.18); background:rgba(var(--discipline-rgb),0.035);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.18em; text-transform:uppercase; color:var(--label-blue); margin-bottom:6px;">01 // Structural Lens Brief</div>
+<div style="font-size:22px; font-weight:700; color:#232321; letter-spacing:-0.04em; line-height:1.1;">£2,000</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text-faint); margin-top:2px;">Fixed fee · 7-day delivery</div>
+</div>
+<div style="padding:16px 20px; flex:1;">
+<p style="margin:0 0 10px; font-size:13px; color:var(--text-dim); line-height:1.68;">A 6–10 page written analysis extracting the architecture of one bounded problem, system, product, method or body of work. Identifies its principal functions, boundaries, dependencies and structural tensions.</p>
+<p style="margin:0 0 10px; font-size:12px; color:var(--text-faint); line-height:1.6; font-style:italic;">You know the domain. I name what it is actually built on.</p>
+<p style="margin:0; font-size:11.5px; color:var(--text-faint); line-height:1.6;">Stops at architecture extraction. Not a full failure diagnosis or redesign.</p>
+</div>
+<div style="padding:14px 20px; border-top:1px solid rgba(35,35,33,.18);">
+<a class="btn btn-full" data-jf-contact="1" data-jf-subject="Structural Lens Brief enquiry" href="mailto:hello@jamieforrester.com" style="display:flex; justify-content:center; font-size:10px; width:100%; box-sizing:border-box; color:var(--cta-blue); border-color:rgba(var(--discipline-rgb),0.320); background:rgba(var(--discipline-rgb),0.080);">REQUEST STRUCTURAL LENS</a>
+</div>
+</div>
+<div class="motion-card" style="border:1px solid rgba(35,35,33,.18); border-radius:16px; overflow:hidden; background:linear-gradient(160deg,rgba(var(--discipline-rgb),0.055) 0%,rgba(var(--discipline-rgb),0.015) 50%,transparent 100%); position:relative; display:flex; flex-direction:column;">
+<div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,rgba(var(--discipline-rgb),0.700) 40%,rgba(var(--discipline-rgb),0.900) 60%,transparent);opacity:0.7;"></div>
+<div style="padding:16px 20px 12px; border-bottom:1px solid rgba(35,35,33,.18); background:rgba(var(--discipline-rgb),0.040);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.18em; text-transform:uppercase; color:var(--label-blue); margin-bottom:6px;">02 // Diagnostic Artifact</div>
+<div style="font-size:26px; font-weight:700; color:#232321; letter-spacing:-0.04em; line-height:1.1;">£10,000</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text-faint); margin-top:2px;">Fixed fee · 14-day delivery*</div>
+</div>
+<div style="padding:16px 20px; flex:1;">
+<p style="margin:0 0 4px; font-size:14px; font-weight:600; color:#232321; line-height:1.4;">Find out why the fixes haven’t held.</p>
+<p style="margin:0 0 14px; font-size:12.5px; color:var(--text-dim); line-height:1.65;">A diagnosis of one recurring failure: what is breaking, why earlier fixes haven’t held, where the burden is carried and what structural conditions must change first. Conclusions are stated with their limits.</p>
+<ul style="margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:var(--cta-blue); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Primitive definition<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What the system actually exists to do, not what it claims to do</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:var(--cta-blue); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Invariants and enforcement map<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The rules that must hold, and where they’re failing</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:var(--cta-blue); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Governing diagnosis<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The core cause that explains why fixes haven’t held</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:var(--cta-blue); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Build map<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What the diagnosis means for the order and shape of changes</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:#635e55;"><span style="color:#635e55; font-family:'IBM Plex Mono',monospace; flex:0 0 14px;">–</span><span>Translation Artifact<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The findings in plain language for leadership and teams</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:#635e55;"><span style="color:#635e55; font-family:'IBM Plex Mono',monospace; flex:0 0 14px;">–</span><span>Redesign Executive Summary<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">A board-ready summary of the redesign</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:#635e55;"><span style="color:#635e55; font-family:'IBM Plex Mono',monospace; flex:0 0 14px;">–</span><span>Target boundary redesign<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What changes, and what stays the same</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:#635e55;"><span style="color:#635e55; font-family:'IBM Plex Mono',monospace; flex:0 0 14px;">–</span><span>Transition sequence<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The order the changes must happen in</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:#635e55;"><span style="color:#635e55; font-family:'IBM Plex Mono',monospace; flex:0 0 14px;">–</span><span>Builder handoff specification<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">A build-ready spec for your team or chosen partners</span></span></li>
+</ul>
+</div>
+<div style="padding:14px 20px; border-top:1px solid rgba(35,35,33,.18);">
+<a class="btn btn-primary btn-full" data-jf-brief="1" href="mailto:hello@jamieforrester.com?subject=Five-Line%20Brief" style="display:flex; justify-content:center; font-size:10px; width:100%; box-sizing:border-box;"> SEND FIVE-LINE BRIEF</a>
+</div>
+</div>
+<div class="motion-card full-engagement" style="border:1px solid rgba(35,108,66,0.300); border-radius:16px; overflow:hidden; background:linear-gradient(160deg,rgba(35,108,66,0.070) 0%,rgba(35,108,66,0.025) 50%,transparent 100%); position:relative; box-shadow:0 0 0 1px rgba(35,108,66,0.060); display:flex; flex-direction:column;">
+<div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,rgba(35,108,66,0.700) 40%,rgba(35,108,66,0.900) 60%,transparent);"></div>
+<div style="padding:16px 20px 12px; border-bottom:1px solid rgba(35,108,66,0.140); background:rgba(35,108,66,0.040);">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(35,108,66,0.850); margin-bottom:6px;">03 // Full Structural Engagement</div>
+<div style="font-size:26px; font-weight:700; color:#28603a; letter-spacing:-0.04em; line-height:1.1;">£25,000</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text-faint); margin-top:2px;">Fixed fee · 14 + 14 days* · Four artifacts</div>
+</div>
+<div style="padding:16px 20px; flex:1;">
+<p style="margin:0 0 4px; font-size:14px; font-weight:600; color:#232321; line-height:1.4;">Diagnose the failure. Specify the replacement.</p>
+<p style="margin:0 0 14px; font-size:12.5px; color:var(--text-dim); line-height:1.65;">Diagnosis comes first. Once the diagnosis is confirmed, the engagement specifies the replacement structure, transition conditions and builder requirements. Implementation remains separate.</p>
+<ul style="margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:7px;">
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Primitive definition<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What the system actually exists to do, not what it claims to do</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Invariants and enforcement map<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The rules that must hold, and where they’re failing</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Governing diagnosis<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The core cause that explains why fixes haven’t held</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Build map<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What the diagnosis means for the order and shape of changes</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Translation Artifact<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The findings in plain language for leadership and teams</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Redesign Executive Summary<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">A board-ready summary of the redesign</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Target boundary redesign<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">What changes, and what stays the same</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Transition sequence<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">The order the changes must happen in</span></span></li>
+<li style="display:flex; align-items:baseline; gap:10px; font-size:13px; color:var(--text-dim);"><span style="color:rgba(35,108,66,0.900); font-family:'IBM Plex Mono',monospace; font-weight:700; flex:0 0 14px; font-size:14px;">✓</span><span>Builder handoff specification<span style="display:block; margin-top:2px; font-size:11.5px; line-height:1.45; opacity:0.62;">A build-ready spec for your team or chosen partners</span></span></li>
+</ul>
+</div>
+<div style="padding:14px 20px; border-top:1px solid rgba(35,108,66,0.120);">
+<a class="btn btn-full" data-jf-brief="1" href="mailto:hello@jamieforrester.com?subject=Five-Line%20Brief" style="display:flex; justify-content:center; font-size:10px; color:rgba(35,108,66,0.900); border-color:rgba(35,108,66,0.350); background:rgba(35,108,66,0.080); width:100%; box-sizing:border-box;"> SEND FIVE-LINE BRIEF</a>
+</div>
+</div>
+</div>
+<p style="margin:0; font-size:12px; color:var(--text-faint); line-height:1.65;">Full includes the Diagnostic stage. *Timings start once the agreed evidence and first payment arrive, and pause if more evidence is needed. For Full, the redesign takes a further 14 days from your written confirmation of the diagnosis, and your choice of direction, if two are supported. Full conditions are set out in the engagement terms. <a class="link-blue" href="./services.html">Full service details →</a></p>
+</section>
+<div class="section-divider" id="practice-artifacts"><h2 class="section-divider-label">What the artifact establishes</h2></div>
+<section class="practice-artifact-compact" aria-labelledby="practice-artifacts">
+  <article>
+    <h3>Governing diagnosis</h3>
+    <p class="practice-artifact-before">Before: competing explanations.</p>
+    <p>An evidence-supported explanation of the recurring failure, including its limits.</p>
+  </article>
+  <article>
+    <h3>Replacement specification <span class="practice-artifact-scope">(Full only)</span></h3>
+    <p class="practice-artifact-before">Before: builders lack an agreed architectural source.</p>
+    <p>The proposed target structure and builder requirements, documented before implementation.</p>
+  </article>
+  <article>
+    <h3>Correction requirements</h3>
+    <p class="practice-artifact-before">Before: people use workarounds to cover missing functions.</p>
+    <p>Identifies what the system must carry instead.</p>
+  </article>
+  <article>
+    <h3>Authority requirements</h3>
+    <p class="practice-artifact-before">Before: failure crosses roles without an effective correction owner.</p>
+    <p>Makes explicit where decision rights must change.</p>
+  </article>
+</section>
+<!-- ═══════════════════════════════════════════
+         PUBLIC PROOF SETS
+    ═══════════════════════════════════════════ -->
+<div class="section-divider" id="practice-proofs"><h2 class="section-divider-label">Public proof sets</h2></div>
+<section aria-label="Public proof sets" style="margin-bottom:56px;">
+<div class="jf-mobile-stack" style="display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:16px; margin-bottom:18px;">
+<div><p style="margin:0 0 4px; font-size:14px; color:var(--text-dim); line-height:1.7;"><strong>Three public-evidence cases. One diagnostic method. Inspect the reasoning.</strong></p>
+<p style="margin:0; font-size:12.5px; color:var(--text-faint); line-height:1.65;">Independent analyses, not commissioned client engagements. They demonstrate the method and proposed corrections, not implemented outcomes.</p></div>
+</div>
+<div class="trilogy-grid jf-mobile-stack" style="margin-bottom:16px;">
+<div class="motion-card" style="border:1px solid rgba(35,35,33,.18); border-radius:var(--radius-xl); overflow:hidden; display:flex; flex-direction:column;">
+<a aria-label="Outlier proof set" href="./examples-outlier.html" style="display:block; border-bottom:none; padding:0;">
+<img loading="lazy" decoding="async" height="860" width="592" alt="Outlier proof set" src="./assets/images/proofs/outlier/outlier1-image.png" style="display:block; width:100%; height:140px; object-fit:cover; object-position:top;"/>
+</a>
+<div style="padding:16px 18px; flex:1; display:flex; flex-direction:column; gap:8px;">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--label-blue);">01 // Outlier AI</div>
+<div style="font-size:13.5px; font-weight:700; color:#232321; line-height:1.3;">Recruited as an expertise market. Operated as a reliability pipeline. The worker becomes a node of hidden friction.</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--text-faint); line-height:1.7;"><span style="color:var(--discipline-label);">Public:</span> Translation · Diagnostic · Redesign Summary<br/><span style="color:#28603a;">Restricted:</span> Full Redesign Artifact</div>
+<a class="link-blue" href="./examples-outlier.html" style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; margin-top:auto;">View proof set →</a>
+</div>
+</div>
+<div class="motion-card" style="border:1px solid rgba(35,35,33,.18); border-radius:var(--radius-xl); overflow:hidden; display:flex; flex-direction:column;">
+<a aria-label="NHS proof set" href="./examples-nhs.html" style="display:block; border-bottom:none; padding:0;">
+<img loading="lazy" decoding="async" height="860" width="594" alt="NHS proof set" src="./assets/images/proofs/nhs/nhs1-image.png" style="display:block; width:100%; height:140px; object-fit:cover; object-position:top;"/>
+</a>
+<div style="padding:16px 18px; flex:1; display:flex; flex-direction:column; gap:8px;">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--label-blue);">02 // NHS Primary Care</div>
+<div style="font-size:13.5px; font-weight:700; color:#232321; line-height:1.3;">Record-rich system. Continuity-poor reality. The patient becomes the carrier of memory.</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--text-faint); line-height:1.7;"><span style="color:var(--discipline-label);">Public:</span> Translation · Diagnostic · Redesign Summary<br/><span style="color:#28603a;">Restricted:</span> Full Redesign Artifact</div>
+<a class="link-blue" href="./examples-nhs.html" style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; margin-top:auto;">View proof set →</a>
+</div>
+</div>
+<div class="motion-card" style="border:1px solid rgba(35,35,33,.18); border-radius:var(--radius-xl); overflow:hidden; display:flex; flex-direction:column;">
+<a aria-label="Patreon proof set" href="./examples-patreon.html" style="display:block; border-bottom:none; padding:0;">
+<img loading="lazy" decoding="async" height="858" width="594" alt="Patreon proof set" src="./assets/images/proofs/patreon/patreon1-image.png" style="display:block; width:100%; height:140px; object-fit:cover; object-position:top;"/>
+</a>
+<div style="padding:16px 18px; flex:1; display:flex; flex-direction:column; gap:8px;">
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:0.16em; text-transform:uppercase; color:var(--label-blue);">03 // Patreon / Apple IAP</div>
+<div style="font-size:13.5px; font-weight:700; color:#232321; line-height:1.3;">Patronage primitive cannot be expressed inside Apple's IAP grammar. Two mutually exclusive exits.</div>
+<div style="font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--text-faint); line-height:1.7;"><span style="color:var(--discipline-label);">Public:</span> Translation · Diagnostic · Redesign Summary<br/><span style="color:#28603a;">Restricted:</span> Two Full Redesign Artifacts: Path A · Path B</div>
+<a class="link-blue" href="./examples-patreon.html" style="font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; margin-top:auto;">View proof set →</a>
+</div>
+</div>
+</div>
+<a class="btn btn-primary" href="./examples.html">VIEW ALL PROOF SETS →</a>
+</section>
+<!-- ═══════════════════════════════════════════
+         RESEARCH - three paper cards
+    ═══════════════════════════════════════════ -->
+<div class="section-divider" id="practice-scan"><h2 class="section-divider-label">60-second diagnostic scan</h2></div>
+<div class="scan-layout-grid jf-mobile-stack" style="display:grid; grid-template-columns: 1fr 280px; gap:32px; align-items:center; margin-bottom:56px;">
+<div>
+<h3 style="margin:0 0 10px; font-size:clamp(1.2rem,1rem + 0.6vw,1.6rem); font-weight:700; color:#232321; letter-spacing:-0.03em; line-height:1.2;">Self-screen before sending a brief.</h3>
+<p style="margin:0; font-size:14px; color:var(--text-dim); line-height:1.7;">Four questions to help recognise a possible structural problem and decide whether further investigation is warranted. A first-pass screen, not a diagnosis.</p>
+</div>
+<div class="scan-entry-card" style="margin-bottom:0;">
+<div class="scan-entry-badge">
+<span class="scan-entry-eyebrow">// 60-Second Scan</span>
+<span class="scan-entry-tag">Free · Self-guided</span>
+</div>
+<a class="btn btn-primary btn-large" href="./diagnostic-scan.html" style="width:100%; justify-content:center; margin-top:12px; display:flex;">RUN THE SCAN →</a>
+</div>
+</div>
+<div class="section-divider" id="practice-start"><h2 class="section-divider-label">How to start</h2></div>
+<section aria-label="How to start" class="card" style="margin-bottom:32px;">
+<p class="lead" style="margin-bottom:6px;">Send the repeated failure. Not the proposed fix.</p>
+<p style="margin:0 0 20px; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--text-faint); letter-spacing:0.04em;">The five-line brief. No diagnosis yet. Just the signal.</p>
+<div class="process-strip jf-mobile-stack">
+<div class="process-card"><span aria-hidden="true" class="process-card-num">01</span><span class="process-step">Step 01</span><p><strong>Describe the problem.</strong> Send the Five-Line Brief for a recurring failure, or contact me about a Structural Lens.</p></div>
+<div class="process-card"><span aria-hidden="true" class="process-card-num">02</span><span class="process-step">Step 02</span><p><strong>Establish fit.</strong> I review the initial problem and scope. Qualification is free; it is not a diagnosis.</p></div>
+<div class="process-card"><span aria-hidden="true" class="process-card-num">03</span><span class="process-step">Step 03</span><p><strong>Agree the work.</strong> If suitable, we agree the fixed fee, evidence requirements and written deliverable before paid work begins.</p></div>
+</div>
+<p style="margin:14px 0 0; font-size:13px;"><a class="link-blue" href="./how-it-works.html">See exactly how an engagement runs, step by step →</a></p>
+<div class="signal-box" style="margin-top:20px;">
+<span class="mini-kicker">Send these five lines</span>
+<ol class="signal-list">
+<li class="signal-item"><span class="signal-num">01</span><span><strong>What keeps going wrong?</strong></span></li>
+<li class="signal-item"><span class="signal-num">02</span><span><strong>What is it costing?</strong> Money, time, trust, load, or drift.</span></li>
+<li class="signal-item"><span class="signal-num">03</span><span><strong>Where does it show up?</strong> Teams, roles, systems, or touchpoints.</span></li>
+<li class="signal-item"><span class="signal-num">04</span><span><strong>What has already been tried?</strong></span></li>
+<li class="signal-item"><span class="signal-num">05</span><span><strong>What cannot change?</strong> Non-negotiables and constraints.</span></li>
+</ol>
+</div>
+<div class="callout"><p><strong>If the work is not the right fit, I will say so.</strong></p></div>
+<div class="actions" style="margin-top:20px;">
+<a class="btn btn-primary btn-large" data-jf-brief="1" href="mailto:hello@jamieforrester.com?subject=Five-Line%20Brief">SEND FIVE-LINE BRIEF</a>
+</div>
+</section>
+<div class="section-divider" id="practice-research"><h2 class="section-divider-label">The research behind the diagnosis</h2></div>
+<section aria-label="Research" class="card" style="margin-bottom:56px;">
+<div class="label-row">
+<span class="label">// Diagnostic Lens Trilogy</span>
+<span class="label-note">3 papers · one closed diagnostic loop</span>
+</div>
+<p class="lead">Three foundational papers examining structural mismatch, concentrated burden and the missing redesign layer.</p>
+<div class="jf-mobile-stack" style="margin-top:20px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:stretch;">
+<!-- Paper 01 -->
+<div class="motion-card" style="padding:20px; border:1px solid rgba(62,52,43,0.070); border-radius:14px; background:rgba(62,52,43,0.018); min-width:0; display:flex; flex-direction:column;">
+<a aria-label="Open The Expertise Illusion in AI Task Marketplaces on SSRN" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6468800" rel="noopener" style="border-bottom:none; display:block; margin-bottom:16px;" target="_blank">
+<img loading="lazy" decoding="async" height="1200" width="797" alt="Cover: The Expertise Illusion in AI Task Marketplaces" src="./assets/images/research/paper1-image-web.jpg" style="width:100%; height:160px; object-fit:cover; object-position:top; border-radius:8px; border:1px solid rgba(62,52,43,0.100); box-shadow:none; display:block;"/>
+</a>
+<span class="mini-kicker" style="margin:0 0 10px;">Published paper 01</span>
+<h3 style="margin:0 0 8px; font-size:clamp(1.05rem,0.95rem+0.25vw,1.32rem); font-weight:700; color:#232321; letter-spacing:-0.03em; line-height:1.2;">The Expertise Illusion in AI Task Marketplaces</h3>
+<p style="margin:0 0 12px; font-size:12.5px; color:var(--text-faint); font-style:italic; line-height:1.6;">Diagnostic instrument: Interface-legitimacy mismatch</p>
+<p style="font-size:13px; color:var(--text-dim); line-height:1.72; margin:0 0 16px;">How reliability pipelines borrow the language of expertise and create a structural mismatch between signalled capability and consumed capability.</p>
+<a class="link-blue" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6468800" rel="noopener" style="font-size:13px; margin-top:auto;" target="_blank">View paper →</a>
+</div>
+<!-- Paper 02 -->
+<div class="motion-card" style="padding:20px; border:1px solid rgba(62,52,43,0.070); border-radius:14px; background:rgba(62,52,43,0.018); min-width:0; display:flex; flex-direction:column;">
+<a aria-label="Open The Four-Function Law of Scalable Institutions on SSRN" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6468904" rel="noopener" style="border-bottom:none; display:block; margin-bottom:16px;" target="_blank">
+<img loading="lazy" decoding="async" height="1200" width="800" alt="Cover: The Four-Function Law of Scalable Institutions" src="./assets/images/research/paper2-image-web.jpg" style="width:100%; height:160px; object-fit:cover; object-position:top; border-radius:8px; border:1px solid rgba(62,52,43,0.100); box-shadow:none; display:block;"/>
+</a>
+<span class="mini-kicker" style="margin:0 0 10px;">Published paper 02</span>
+<h3 style="margin:0 0 8px; font-size:clamp(1.05rem,0.95rem+0.25vw,1.32rem); font-weight:700; color:#232321; letter-spacing:-0.03em; line-height:1.2;">The Four-Function Law of Scalable Institutions</h3>
+<p style="margin:0 0 12px; font-size:12.5px; color:var(--text-faint); font-style:italic; line-height:1.6;">Diagnostic instrument: Four-Function Law (Sensing · Interpretation · Authority · Memory)</p>
+<p style="font-size:13px; color:var(--text-dim); line-height:1.72; margin:0 0 16px;">Establishes what happens when sensing, interpretation, authority, and memory remain fused at the same human node under ambiguity and consequence.</p>
+<a class="link-blue" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6468904" rel="noopener" style="font-size:13px; margin-top:auto;" target="_blank">View paper →</a>
+</div>
+<!-- Paper 03 -->
+<div class="motion-card" style="padding:20px; border:1px solid rgba(62,52,43,0.070); border-radius:14px; background:rgba(62,52,43,0.018); min-width:0; display:flex; flex-direction:column;">
+<a aria-label="Open Why Systems Can't Fix Themselves: The Missing Redesign Layer on SSRN" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6469058" rel="noopener" style="border-bottom:none; display:block; margin-bottom:16px;" target="_blank">
+<img loading="lazy" decoding="async" height="1200" width="800" alt="Cover: Why Systems Can't Fix Themselves: The Missing Redesign Layer" src="./assets/images/research/paper3-image-web.jpg" style="width:100%; height:160px; object-fit:cover; object-position:top; border-radius:8px; border:1px solid rgba(62,52,43,0.100); box-shadow:none; display:block;"/>
+</a>
+<span class="mini-kicker" style="margin:0 0 10px;">Published paper 03</span>
+<h3 style="margin:0 0 8px; font-size:clamp(1.05rem,0.95rem+0.25vw,1.32rem); font-weight:700; color:#232321; letter-spacing:-0.03em; line-height:1.2;">Why Systems Can't Fix Themselves: The Missing Redesign Layer</h3>
+<p style="margin:0 0 12px; font-size:12.5px; color:var(--text-faint); font-style:italic; line-height:1.6;">Diagnostic instrument: The redesign layer, the upstream layer absent by default in most self-correcting systems</p>
+<p style="font-size:13px; color:var(--text-dim); line-height:1.72; margin:0 0 16px;">Introduces the Redesign Law and correction collapse, showing why execution and diagnosis cannot reliably produce redesign from inside the same correction loops.</p>
+<a class="link-blue" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6469058" rel="noopener" style="font-size:13px; margin-top:auto;" target="_blank">View paper →</a>
+</div>
+</div>
+<p style="margin:20px 0 0; font-size:13px; color:var(--text-faint); line-height:1.65; border-top:1px solid rgba(62,52,43,0.060); padding-top:16px;">Ten published papers are free to read. The complete Diagnostic Taxonomy is available on request.</p>
+<div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
+<a class="btn" href="./trilogy.html">VIEW THE TRILOGY →</a>
+<a class="btn" href="./research.html">VIEW ALL RESEARCH →</a>
+</div>
+</section>
+<div class="section-divider" id="practice-signal"><h2 class="section-divider-label">Start with the signal</h2></div>
+<section aria-label="Final contact" class="card" style="margin-bottom:32px; text-align:center;">
+<p class="lead" style="margin:0 auto 8px; max-width:60ch;"><strong>Before another fix, establish what needs fixing.</strong></p>
+<p style="margin:0 auto 20px; max-width:68ch; font-size:13px; color:var(--text-faint); line-height:1.7;">If previous fixes haven’t held, send the Five-Line Brief. I’ll assess whether structural diagnosis is appropriate before proposing paid work.</p>
+<div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center;">
+<a class="btn btn-primary btn-large" data-jf-brief="1" href="mailto:hello@jamieforrester.com?subject=Five-Line%20Brief">SEND FIVE-LINE BRIEF</a>
+<a class="btn btn-large" data-jf-contact="1" data-jf-subject="Website enquiry: Index" href="mailto:hello@jamieforrester.com">CONTACT</a>
+</div>
+<p style="margin:14px 0 0; font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text-faint);">If the case is not structural, I will say so.</p>
+</section>
+<div style="display:flex; justify-content:center; padding:32px 0 0;">
+<a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ BACK TO TOP</a>
+</div>
+</main>
+</div>
+<footer class="site-footer author-footer">
+<div class="site-footer__inner wrap">
+<div class="site-footer__top">
+<section aria-labelledby="footer-brand-heading" class="site-footer__brand">
+<h2 class="site-footer__eyebrow" id="footer-brand-heading">Jamie Forrester</h2>
+<p class="site-footer__summary"><strong class="footer-role">Author &amp; Independent Systems Architect</strong>Books, research and independent professional practice. Exploring the hidden structures that shape how the world works.</p>
+</section>
+<nav aria-labelledby="footer-group-1" class="site-footer__nav"><h2 class="site-footer__heading" id="footer-group-1">Books &amp; author</h2><ul class="site-footer__list"><li><a href="./index.html">Home</a></li><li><a href="./books.html">Books catalogue</a></li><li><a href="./the-ai-did-what/index.html">The AI Did What?</a></li><li><a href="./index.html#notifications">Reader notifications</a></li><li><a href="./about.html">About</a></li></ul></nav>
+<nav aria-labelledby="footer-group-2" class="site-footer__nav"><h2 class="site-footer__heading" id="footer-group-2">Practice</h2><ul class="site-footer__list"><li><a href="./practice.html">Practice overview</a></li><li><a href="./services.html">Services</a></li><li><a href="./how-it-works.html">How it works</a></li><li><a href="./method.html">Method</a></li><li><a href="./examples.html">Proofs</a></li><li><a href="./diagnostic-scan.html">60-Second Scan</a></li><li><a href="./products.html">Tools</a></li></ul></nav>
+<nav aria-labelledby="footer-group-3" class="site-footer__nav"><h2 class="site-footer__heading" id="footer-group-3">Research</h2><ul class="site-footer__list"><li><a href="./research.html">Research overview</a></li><li><a href="./research.html#paper-selector">Published papers</a></li><li><a href="./trilogy.html">Diagnostic Lens Trilogy</a></li><li><a href="./research.html#taxonomy-paper">Diagnostic Taxonomy</a></li><li><a href="./research.html#foundations">Frameworks</a></li></ul></nav>
+<nav aria-labelledby="footer-contact-heading" class="site-footer__nav">
+<h2 class="site-footer__heading" id="footer-contact-heading">Contact &amp; legal</h2>
+<ul class="site-footer__list">
+<li><a data-jf-contact="1" data-jf-subject="Website enquiry" href="mailto:hello@jamieforrester.com">Contact</a></li>
+<li><a class="site-footer__email-address" href="mailto:hello@jamieforrester.com">hello@jamieforrester.com</a></li>
+<li><a href="https://www.linkedin.com/in/jamie-forrester-systems" rel="noopener" target="_blank">LinkedIn</a></li>
+<li><a href="https://x.com/StructuralTruth" rel="noopener" target="_blank">X</a></li>
+<li><a href="https://www.tiktok.com/@forresterbooks" rel="noopener" target="_blank">TikTok</a></li>
+<li><a href="./privacy-policy.html">Privacy Policy</a></li>
+<li><a href="./terms.html">Professional terms</a></li>
+</ul>
+</nav>
+</div>
+<div class="site-footer__bottom">
+<p>© <span id="footer-year">2026</span> Jamie Forrester. All rights reserved.</p>
+<p>Author &amp; Independent Systems Architect · Edinburgh, UK</p>
+</div>
+</div>
+</footer>
+<div aria-hidden="true" class="jf-contact-overlay" id="jfContactOverlay">
+<section aria-labelledby="jfContactTitle" aria-modal="true" class="jf-contact-modal" role="dialog">
+<div class="jf-contact-head">
+<div><span class="jf-contact-kicker">Contact</span><h2 class="jf-contact-title" id="jfContactTitle">Send a message</h2></div>
+<button aria-label="Close contact form" class="jf-contact-close" data-jf-close="" type="button">×</button>
+</div>
+<div class="jf-contact-scroll" id="jfContactFormWrap">
+<p class="jf-contact-intro">Send the message here without opening a mail app. The subject is pre-filled from the link you clicked, but you can edit it. Keep it short, and leave out names, patient details and confidential records.</p>
+<p class="jf-contact-fallback">Prefer your own inbox? Copy <strong>hello@jamieforrester.com</strong></p>
+<form action="https://api.web3forms.com/submit" id="jfContactForm" method="POST">
+<input name="access_key" type="hidden" value="3425d8b4-226c-4d09-82ae-5a37a4e126a2"/>
+<input name="from_name" type="hidden" value="Jamie Forrester Website"/>
+<input id="jfContactSource" name="source_page" type="hidden" value=""/>
+<input autocomplete="off" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+<div class="jf-contact-grid">
+<label class="jf-contact-field"><span class="jf-contact-label">Name</span><input autocomplete="name" class="jf-contact-input" id="jfContactName" name="name" required="" type="text"/></label>
+<label class="jf-contact-field"><span class="jf-contact-label">Email</span><input autocomplete="email" class="jf-contact-input" name="email" required="" type="email"/></label>
+<label class="jf-contact-field jf-contact-field--full"><span class="jf-contact-label">Organisation <span>(optional)</span></span><input autocomplete="organization" class="jf-contact-input" name="organisation" type="text"/></label>
+<label class="jf-contact-field jf-contact-field--full"><span class="jf-contact-label">Subject</span><input class="jf-contact-input" id="jfContactSubject" name="subject" required="" type="text"/></label>
+<label class="jf-contact-field jf-contact-field--full"><span class="jf-contact-label">Message</span><textarea class="jf-contact-textarea" id="jfContactMessage" name="message" required="" rows="6"></textarea></label>
+</div>
+<div class="jf-contact-actions"><button class="jf-contact-submit" type="submit">Send message →</button><span aria-live="polite" class="jf-contact-status" id="jfContactStatus" role="status"></span></div>
+</form>
+</div>
+<div class="jf-contact-success" id="jfContactSuccess"><h3>Message received.</h3><p>I’ll reply to the email address you provided.</p></div>
+</section>
+</div><div aria-hidden="true" class="jf-contact-overlay" id="jfBriefOverlay">
+<section aria-labelledby="jfBriefTitle" aria-modal="true" class="jf-contact-modal jf-contact-modal--brief" role="dialog">
+<div class="jf-contact-head">
+<div><span class="jf-contact-kicker">Five-Line Brief</span><h2 class="jf-contact-title" id="jfBriefTitle">Send the repeated failure</h2></div>
+<button aria-label="Close Five-Line Brief" class="jf-contact-close" data-jf-close="" type="button">×</button>
+</div>
+<div class="jf-contact-scroll" id="jfBriefFormWrap">
+<p class="jf-contact-intro">This is the fit screen for recurring failure. Send the structural signal, not the proposed fix. Keep it short, and leave out names, patient details and confidential records.</p>
+<p class="jf-contact-fallback">Prefer your own inbox? Copy <strong>hello@jamieforrester.com</strong> and use the subject “Five-Line Brief”.</p>
+<form action="https://api.web3forms.com/submit" id="jfBriefForm" method="POST">
+<input name="access_key" type="hidden" value="3425d8b4-226c-4d09-82ae-5a37a4e126a2"/>
+<input name="from_name" type="hidden" value="Jamie Forrester Website"/>
+<input name="subject" type="hidden" value="Five-Line Brief"/>
+<input id="jfBriefSource" name="source_page" type="hidden" value=""/>
+<input autocomplete="off" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+<div class="jf-contact-grid">
+<label class="jf-contact-field"><span class="jf-contact-label">Name</span><input autocomplete="name" class="jf-contact-input" id="jfBriefName" name="name" required="" type="text"/></label>
+<label class="jf-contact-field"><span class="jf-contact-label">Email</span><input autocomplete="email" class="jf-contact-input" name="email" required="" type="email"/></label>
+<label class="jf-contact-field jf-contact-field--full"><span class="jf-contact-label">Organisation <span>(optional)</span></span><input autocomplete="organization" class="jf-contact-input" name="organisation" type="text"/></label>
+<label class="jf-contact-field jf-contact-field--full"><span class="jf-contact-label">System or situation <span>(optional)</span></span><textarea class="jf-contact-textarea" id="jfBriefContext" name="System or situation" rows="2" style="min-height:76px"></textarea></label>
+</div>
+<div class="jf-brief-question"><label class="jf-contact-field"><span class="jf-contact-label"><span class="jf-brief-num">01</span>What keeps going wrong?</span><textarea class="jf-contact-textarea" id="jfBrief1" name="01 - What keeps going wrong?" required="" rows="2" style="min-height:74px"></textarea></label></div>
+<div class="jf-brief-question"><label class="jf-contact-field"><span class="jf-contact-label"><span class="jf-brief-num">02</span>What is it costing?</span><textarea class="jf-contact-textarea" id="jfBrief2" name="02 - What is it costing?" required="" rows="2" style="min-height:74px"></textarea></label></div>
+<div class="jf-brief-question"><label class="jf-contact-field"><span class="jf-contact-label"><span class="jf-brief-num">03</span>Where does it show up?</span><textarea class="jf-contact-textarea" id="jfBrief3" name="03 - Where does it show up?" required="" rows="2" style="min-height:74px"></textarea></label></div>
+<div class="jf-brief-question"><label class="jf-contact-field"><span class="jf-contact-label"><span class="jf-brief-num">04</span>What has already been tried?</span><textarea class="jf-contact-textarea" id="jfBrief4" name="04 - What has already been tried?" required="" rows="2" style="min-height:74px"></textarea></label></div>
+<div class="jf-brief-question"><label class="jf-contact-field"><span class="jf-contact-label"><span class="jf-brief-num">05</span>What cannot change?</span><textarea class="jf-contact-textarea" id="jfBrief5" name="05 - What cannot change?" required="" rows="2" style="min-height:74px"></textarea></label></div>
+<div class="jf-contact-actions"><button class="jf-contact-submit" type="submit">Send Five-Line Brief →</button><span aria-live="polite" class="jf-contact-status" id="jfBriefStatus" role="status"></span></div>
+</form>
+</div>
+<div class="jf-contact-success" id="jfBriefSuccess"><h3>Brief received.</h3><p>I’ll review the signal and reply to the email address you provided.</p></div>
+</section>
+</div><script>(function(){
+  const nav=document.getElementById('site-nav');
+  const header=document.querySelector('header');
+  const year=document.getElementById('footer-year');
+  if(year) year.textContent=new Date().getFullYear();
+  if(nav&&header){
+    const updateNav=()=>nav.classList.toggle('nav-visible',header.getBoundingClientRect().bottom<=0);
+    updateNav();
+    window.addEventListener('scroll',updateNav,{passive:true});
+  }
+
+  const contactOverlay=document.getElementById('jfContactOverlay');
+  const briefOverlay=document.getElementById('jfBriefOverlay');
+  const contactForm=document.getElementById('jfContactForm');
+  const briefForm=document.getElementById('jfBriefForm');
+  if(!contactOverlay||!briefOverlay||!contactForm||!briefForm) return;
+  const liveSite=location.protocol==='https:'&&['jamieforrester.com','www.jamieforrester.com'].includes(location.hostname);
+  const previewMessage='Local preview: online submission is disabled. Email hello@jamieforrester.com to send a real enquiry.';
+  if(!liveSite){
+    [contactForm,briefForm].forEach(form=>{form.querySelector('button[type=submit]').disabled=true;});
+  }
+
+
+  let lastFocus=null;
+  const pageLabel=()=>document.title.replace(/\s*[|–-]\s*Jamie Forrester.*$/i,'').trim()||'Website';
+  function resetView(overlay){
+    if(overlay===contactOverlay){
+      document.getElementById('jfContactFormWrap').style.display='block';
+      document.getElementById('jfContactSuccess').classList.remove('is-visible');
+      document.getElementById('jfContactStatus').textContent='';
+    }else{
+      document.getElementById('jfBriefFormWrap').style.display='block';
+      document.getElementById('jfBriefSuccess').classList.remove('is-visible');
+      document.getElementById('jfBriefStatus').textContent='';
+    }
+  }
+  function openOverlay(overlay){
+    lastFocus=document.activeElement;
+    resetView(overlay);
+    if(!liveSite){
+      const status=overlay.querySelector('.jf-contact-status');
+      if(status)status.textContent=previewMessage;
+    }
+
+    overlay.classList.add('is-open');
+    overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    setTimeout(()=>{const field=overlay.querySelector('input:not([type=hidden]):not([type=checkbox]),textarea');if(field)field.focus();},30);
+  }
+  function closeOverlay(overlay){
+    overlay.classList.remove('is-open');
+    overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(lastFocus&&lastFocus.focus) lastFocus.focus();
+  }
+  function openContact(subject,message){
+    document.getElementById('jfContactSubject').value=subject||('Website enquiry: '+pageLabel());
+    document.getElementById('jfContactMessage').value=message||'';
+    document.getElementById('jfContactSource').value=location.pathname||pageLabel();
+    openOverlay(contactOverlay);
+  }
+  function prefillBriefFromScan(){
+    const map=[['sq1','jfBrief1'],['sq2','jfBrief2'],['sq3','jfBrief3'],['sq4','jfBrief4']];
+    map.forEach(([source,target])=>{
+      const s=document.getElementById(source), t=document.getElementById(target);
+      if(s&&t&&s.value.trim()) t.value=s.value.trim();
+    });
+  }
+  function openBrief(){
+    document.getElementById('jfBriefSource').value=location.pathname||pageLabel();
+    prefillBriefFromScan();
+    openOverlay(briefOverlay);
+  }
+  window.JFContact={open:openContact,openBrief:openBrief};
+
+  document.querySelectorAll('[data-jf-contact]').forEach(el=>{if(el.tagName==='A')el.setAttribute('href','#jfContactOverlay');});
+  document.querySelectorAll('[data-jf-brief]').forEach(el=>{if(el.tagName==='A')el.setAttribute('href','#jfBriefOverlay');});
+
+  document.addEventListener('click',function(ev){
+    const close=ev.target.closest('[data-jf-close]');
+    if(close){ev.preventDefault();const overlay=close.closest('.jf-contact-overlay');if(overlay)closeOverlay(overlay);return;}
+    if(ev.target===contactOverlay){closeOverlay(contactOverlay);return;}
+    if(ev.target===briefOverlay){closeOverlay(briefOverlay);return;}
+    const brief=ev.target.closest('[data-jf-brief]');
+    if(brief){ev.preventDefault();openBrief();return;}
+    const contact=ev.target.closest('[data-jf-contact]');
+    if(contact){ev.preventDefault();openContact(contact.getAttribute('data-jf-subject')||'',contact.getAttribute('data-jf-message')||'');return;}
+  });
+  document.addEventListener('keydown',function(ev){
+    if(ev.key==='Escape'){
+      if(contactOverlay.classList.contains('is-open'))closeOverlay(contactOverlay);
+      if(briefOverlay.classList.contains('is-open'))closeOverlay(briefOverlay);
+    }
+    if(ev.key==='Tab'){
+      const overlay=[contactOverlay,briefOverlay].find(item=>item.classList.contains('is-open'));
+      if(!overlay)return;
+      const stops=[...overlay.querySelectorAll('a[href],button,input,textarea,select,[tabindex]')].filter(el=>!el.disabled&&el.tabIndex>=0&&el.getClientRects().length);
+      if(!stops.length)return;
+      if(ev.shiftKey&&(document.activeElement===stops[0]||!overlay.contains(document.activeElement))){
+        ev.preventDefault();stops[stops.length-1].focus();
+      }else if(!ev.shiftKey&&(document.activeElement===stops[stops.length-1]||!overlay.contains(document.activeElement))){
+        ev.preventDefault();stops[0].focus();
+      }
+    }
+  });
+
+  async function submit(form,statusEl,wrap,success){
+    const button=form.querySelector('button[type=submit]');
+    if(!liveSite){statusEl.textContent=previewMessage;return;}
+    if(button.disabled)return;
+    statusEl.className='jf-contact-status';
+    statusEl.textContent='Sending…';
+    button.disabled=true;
+    try{
+      const response=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      const json=await response.json();
+      if(!response.ok||!json.success) throw new Error(json.message||'Submission failed');
+      form.reset();
+      wrap.style.display='none';
+      success.classList.add('is-visible');
+      success.tabIndex=-1;success.focus();
+      statusEl.textContent='';
+    }catch(err){
+      statusEl.classList.add('is-error');
+      statusEl.textContent='Could not send. Please copy hello@jamieforrester.com and email directly.';
+    }finally{button.disabled=false;}
+  }
+  contactForm.addEventListener('submit',ev=>{ev.preventDefault();submit(contactForm,document.getElementById('jfContactStatus'),document.getElementById('jfContactFormWrap'),document.getElementById('jfContactSuccess'));});
+  briefForm.addEventListener('submit',ev=>{ev.preventDefault();submit(briefForm,document.getElementById('jfBriefStatus'),document.getElementById('jfBriefFormWrap'),document.getElementById('jfBriefSuccess'));});
+})();</script></body>
+</html>

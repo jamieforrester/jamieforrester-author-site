@@ -644,3 +644,14 @@ html { scroll-padding-top: var(--author-scroll-offset, 68px); }
   .hero-grid > figure.hero-art { order:3; grid-row:auto; margin:4px 0 26px; }
 }
 
+/* Phones (AI book page): mock-up straight after the title; author portrait centred above the bio. */
+@media(max-width:600px) {
+  .book-feature .catalogue-feature-grid { row-gap:0; }
+  .book-feature .catalogue-feature-grid > div { display:contents; }
+  .book-feature .catalogue-feature-grid > div > * { order:4; }
+  .book-feature .catalogue-feature-grid > div > .eyebrow { order:1; }
+  .book-feature .catalogue-feature-grid > div > .catalogue-feature-title { order:2; }
+  .book-feature .catalogue-feature-grid > figure.hero-art { order:3; grid-row:auto; margin:4px 0 26px; }
+  .book-landing .author-grid > img.portrait { order:-1; justify-self:center; width:min(200px,70%); }
+}
+

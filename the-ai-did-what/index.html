@@ -44,6 +44,14 @@
 .back-cover .about-editorial-split > div.back-cover-body p.back-cover-tagline { font-weight:700; color:#fff; margin:26px 0 0; }
 .book-parts .part-question { color:var(--ink); font-weight:600; margin-bottom:10px; }
 .book-parts .part-line { font-size:14px; line-height:1.55; }
+.book-parts.book-parts-four { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.book-parts .part-underneath { grid-column:1/-1; background:#c80404; border-top-color:#c80404; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); column-gap:40px; align-items:start; padding:26px 24px; }
+.book-parts .part-underneath > span { grid-column:1/-1; color:#f3d9c4; }
+.book-parts .part-underneath h3 { color:#fff; font-size:1.6rem; grid-column:1; grid-row:2 / span 2; margin:0; }
+.book-parts .part-underneath .part-question { color:#fff; grid-column:2; }
+.book-parts .part-underneath .part-line { color:#fbf3e6; grid-column:2; font-size:15px; }
+@media(max-width:850px){ .book-parts.book-parts-four { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px){ .book-parts.book-parts-four { grid-template-columns:1fr; } .book-parts .part-underneath { display:block; padding:21px 17px; } .book-parts .part-underneath h3 { margin-bottom:12px; } }
 @media(max-width:900px){ .back-cover-grid { gap:30px; } .back-cover .back-cover-question { max-width:none; } }
 </style>
 </head>
@@ -94,13 +102,13 @@
   </section>
   <section class="section" aria-labelledby="inside-book">
     <div class="wrap">
-      <p class="eyebrow">Inside the book</p><h2 id="inside-book">Five parts. Four questions and what happens when the work is carried.</h2>
-      <div class="book-parts">
+      <p class="eyebrow">Inside the book</p><h2 id="inside-book">Four questions, and the one underneath them all.</h2>
+      <div class="book-parts book-parts-four">
         <article><span>Part I</span><h3>Sensing</h3><p class="part-question">What reaches the system?</p><p class="part-line">A system can only work with what gets in. Miss something here, and every step after works from the wrong picture.</p></article>
         <article><span>Part II</span><h3>Interpretation</h3><p class="part-question">What does it mean?</p><p class="part-line">Getting the information in is only half the job. Someone, or something, still has to work out what it means.</p></article>
         <article><span>Part III</span><h3>Authority</h3><p class="part-question">What may happen?</p><p class="part-line">Every system lets something happen. The question is who decided that, and who pays if it’s wrong.</p></article>
         <article><span>Part IV</span><h3>Memory</h3><p class="part-question">What survives into the next decision?</p><p class="part-line">The record can grow while the memory doesn’t. What counts is what the next person can actually use.</p></article>
-        <article><span>Part V</span><h3>When the Work Was Carried</h3><p class="part-question">Who carries it?</p><p class="part-line">The work a machine can’t do has to go somewhere. In these stories, someone chose where.</p></article>
+        <article class="part-underneath"><span>Part V</span><h3>When the Work Was Carried</h3><p class="part-question">Who carries it?</p><p class="part-line">The work a machine can’t do has to go somewhere. In these stories, someone chose where.</p></article>
       </div>
     </div>
   </section>

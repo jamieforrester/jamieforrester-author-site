@@ -44,14 +44,21 @@
 .back-cover .about-editorial-split > div.back-cover-body p.back-cover-tagline { font-weight:700; color:#fff; margin:26px 0 0; }
 .book-parts .part-question { color:var(--ink); font-weight:600; margin-bottom:10px; }
 .book-parts .part-line { font-size:14px; line-height:1.55; }
-.book-parts.book-parts-four { grid-template-columns:repeat(4,minmax(0,1fr)); }
-.book-parts .part-underneath { grid-column:1/-1; background:#c80404; border-top-color:#c80404; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); column-gap:40px; align-items:start; padding:26px 24px; }
-.book-parts .part-underneath > span { grid-column:1/-1; color:#f3d9c4; }
-.book-parts .part-underneath h3 { color:#fff; font-size:1.6rem; grid-column:1; grid-row:2 / span 2; margin:0; }
-.book-parts .part-underneath .part-question { color:#fff; grid-column:2; }
-.book-parts .part-underneath .part-line { color:#fbf3e6; grid-column:2; font-size:15px; }
-@media(max-width:850px){ .book-parts.book-parts-four { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-@media(max-width:600px){ .book-parts.book-parts-four { grid-template-columns:1fr; } .book-parts .part-underneath { display:block; padding:21px 17px; } .book-parts .part-underneath h3 { margin-bottom:12px; } }
+.book-parts .part-underneath { background:#c80404; border-top-color:#c80404; }
+.book-parts .part-underneath > span { color:#f3d9c4; }
+.book-parts .part-underneath h3 { color:#fff; }
+.book-parts .part-underneath .part-question { color:#fff; }
+.book-parts .part-underneath .part-line { color:#fbf3e6; }
+.sources-button span { margin-left:8px; }
+@media(max-width:850px){ .book-parts .part-underneath { grid-column:1/-1; } }
+.sources-band { background:var(--soft); border-block:1px solid var(--line); }
+.sources-stats { display:flex; flex-wrap:wrap; gap:14px 44px; margin:0 0 22px; }
+.sources-stats div { display:flex; flex-direction:column-reverse; }
+.sources-stats dd { margin:0; font:700 clamp(2.6rem,4.6vw,3.6rem)/1 var(--sans); letter-spacing:-.05em; color:#c80404; }
+.sources-stats dt { margin-top:6px; font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.button.sources-button { background:#c80404; border-color:#c80404; color:#fff; margin-top:6px; }
+.button.sources-button:hover { background:var(--red-deep,#a00404); border-color:var(--red-deep,#a00404); color:#fff; }
+@media(max-width:600px){ .book-parts.book-parts-four { grid-template-columns:1fr; } }
 @media(max-width:900px){ .back-cover-grid { gap:30px; } .back-cover .back-cover-question { max-width:none; } }
 </style>
 </head>
@@ -112,9 +119,13 @@
       </div>
     </div>
   </section>
-  <section class="section" aria-labelledby="book-sources"><div class="wrap about-editorial-split">
+  <section class="section sources-band" aria-labelledby="book-sources"><div class="wrap about-editorial-split">
     <div><p class="eyebrow">Notes and sources</p><h2 id="book-sources">Every story is checked against its sources.</h2></div>
-    <div><p>The book's notes list the sources for every story. The full list, with links, is online: 109 stories and 281 sources, chapter by chapter in book order.</p><a class="text-link" href="sources/index.html">See the notes and sources <span aria-hidden="true">↗︎</span></a></div>
+    <div>
+      <dl class="sources-stats"><div><dt>Stories</dt><dd>109</dd></div><div><dt>Sources</dt><dd>281</dd></div><div><dt>Chapters</dt><dd>16</dd></div></dl>
+      <p>The book's notes list the sources for every story. The full list is online, with links, chapter by chapter in book order.</p>
+      <a class="button sources-button" href="sources/index.html">See the notes and sources <span aria-hidden="true">→</span></a>
+    </div>
   </div></section>
   <section class="section" aria-labelledby="book-author"><div class="wrap author-grid">
     <div><p class="eyebrow">About the author</p><h2 id="book-author">Jamie Forrester</h2><p>An author and Independent Systems Architect based in Edinburgh. My writing explores the hidden structures shaping how the world works and what people tend to overlook.</p><a class="text-link" href="../about.html">More about me <span aria-hidden="true">↗︎</span></a></div>
